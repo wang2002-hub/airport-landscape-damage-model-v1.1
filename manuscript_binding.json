@@ -1,10 +1,12 @@
 {
-  "version": "1.1",
-  "files": [
+  "version": "1.2",
+  "status": "pending_submission",
+  "note": "The v1.2 submission files are not final and are therefore not bound here. This record is completed at submission. The entries below are the v1.1 submission files, retained for reference.",
+  "v1_1_files": [
     {
       "file": "Cover_Letter.docx",
-      "bytes": 23512,
-      "sha256": "2f8018df8a079aa9f16d9a1d92aa54c87f274474038d0dbf2e62b9c259c8a25e"
+      "bytes": 34086,
+      "sha256": "a1013fb9fcfb6bbb9e0835f1680eac7f2d7febcc20a493b414f88b128e149a0e"
     },
     {
       "file": "Graphical_Abstract.docx",
@@ -23,8 +25,8 @@
     },
     {
       "file": "Supplementary_Information_RESS_R5_clean.docx",
-      "bytes": 2529712,
-      "sha256": "6b972ceb7901806703fc3ca57af58eede4d9b5288c3fe5e140f4cb913f512f86"
+      "bytes": 6109792,
+      "sha256": "fc0c47ded6f6895a577e69c90fa8bdeca2b68d4c360246a41ac221bf560f9a8e"
     }
   ],
   "scope": "Hashes only; manuscript text is excluded from public code."

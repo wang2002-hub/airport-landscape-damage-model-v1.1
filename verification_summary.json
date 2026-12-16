@@ -1,6 +1,6 @@
 {
   "package_status": "prepared_and_locally_checked",
-  "components": 24,
+  "components": 25,
   "registered_entries": 42,
   "python_sources_syntax_checked": 90,
   "all_registered_help_interfaces_passed": true,
@@ -17,24 +17,24 @@
     "4",
     "5",
     "6",
+    "7",
     "S3",
-    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S10",
     "S11",
-    "S12",
-    "graphical_abstract"
+    "GA"
   ],
   "retained_asset_and_route_only_figures": [
     "1",
     "S1",
     "S2",
-    "S5",
-    "S6",
-    "S7",
-    "S8",
-    "S9",
-    "S10"
+    "S4",
+    "S9"
   ],
-  "visual_checks": "Ten current re-exported figures were visually reviewed; automated geometry/text checks retained in local audit records.",
+  "visual_checks": "Thirteen figures plus the graphical abstract were re-exported under BIRDSTRIKE_YEAR_SPEC=period at 600 dpi with LZW-compressed TIFF and a PNG preview. All strict panel-alignment audits returned PASS (0 fail, 0 warn) and the Fig. 7 geometry self-check passed. The re-exported Fig. 7 keeps every label at or above the 8.2 pt floor recorded in its geometry record, with the widest footer line 365.0 pt wide, its right edge at 416.5 pt inside the 468 pt canvas. Figures S8, S10 and S11 re-rendered pixel-identical to v1.1, confirming their inputs are year-specification independent. Figures whose font stack starts with Arial are not byte-reproducible against the v1.1 assets in this environment; content is unaffected (figure_rebuild_report.md section 7).",
   "retained_component_records": "Other component verification_summary.json files are retained source checks, not claims of all components being executed again in one environment.",
   "environment": "Python 3.12. Analysis and drawing dependency scopes are separate. Optional GIS imports are deferred where needed so help remains accessible.",
   "not_claimed": [
@@ -72,5 +72,38 @@
       "source_record_sha256": "2ee0b5fc70f6b1ce4d4004e1bc2e9ce1e205bd8309938f87fd7d683d65f5e84b"
     }
   ],
-  "archive_check": "CRC, full extracted membership, SHA-256, standard-library replay and documentation replay are checked during delivery; the external delivery report records the archive hash."
+  "archive_check": "CRC, full extracted membership, SHA-256, standard-library replay and documentation replay are checked during delivery; the external delivery report records the archive hash.",
+  "figure_numbering": "Main-text figures use the R8 order, in which the coding-breakdown section moved to 4.1: 1 study design, 2 reporting signals, 3 damage extent, 4 national profiles, 5 airport comparisons, 6 paired profiles and overlap, 7 review protocol. Supplementary figures keep S1-S11. The plotting scripts now emit these filenames directly; the v1.1 hand-rename step is gone. manifest_sha256.csv, verification/ and the per-component figure_mapping.json are retained v1.1 records and still carry the v1.0/v1.1 stems with the SHA-256 of the files produced then.",
+  "year_specification": "The v1.2 main model is BIRDSTRIKE_YEAR_SPEC=period (linear year term plus coded period categories {2015, 2016, 2017+}). The second delivery (period_outputs/) supplied the audit, reference-comparison and bootstrap results the first distribution lacked, so every figure except five now renders from period results. Component inputs that are pure projections of delivered tables were rebuilt by build_period_figure_inputs.py and build_period_supplement_inputs.py; four tables that draw_local_uncertainty.py needs were reconstructed rather than delivered, which makes that script's internal cross-check of those four circular (report section 3).",
+  "figures_not_yet_re_exported_under_period": {
+    "resolved_for": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "S3",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S10",
+      "S11",
+      "GA"
+    ],
+    "partial": [],
+    "still_outstanding": [
+      "1",
+      "S1",
+      "S2",
+      "S4",
+      "S9"
+    ],
+    "reasons": "Per-figure reasons are in figure_rebuild_report.md section 5 and the note column of figure_correspondence.csv."
+  },
+  "year_specification_parameterisation": "Figure self-checks resolve through year_spec.py, selected by BIRDSTRIKE_YEAR_SPEC (default linear). The linear branch returns the unmodified v1.1 constants so the v1.1 release still verifies; the period branch reads every value from a bundled period result file and raises ExpectationUnavailable, naming the missing file, when one is absent. From the Fig. 7 revision the same mechanism also carries booleans, not only constants: an expectation may be a value or a zero-argument callable that reads the relevant result file, which is how both the linear and the period branch of the two JFK simultaneous-interval checks are sourced from files rather than hard-coded.",
+  "supplementary_table_numbering": "New Table S22 (Year specification sensitivity) inserted; former S22-S30 shifted to S23-S31. record_index.json now holds 31 contiguous entries S1-S31.",
+  "simultaneous_interval_provenance": "Two distinct max-statistic families, each with a released generator; the gap is naming, not computation. ABSOLUTE: absolute_sim_low/high equal max_stat_low/high from profile_airports.py -> target_simultaneous_relative.csv (centering=fitted_estimate, critical 2.907823), centred on the airport O/E. RELATIVE: relative_sim_low/high and the primary simultaneous column of target_relative_comparisons.csv equal simultaneous_low/high from the documentation_partition component -> relative_airport_simultaneous.csv (centering=fitted_estimate, critical 2.888416 period / 2.901569 linear), centred on the airport-to-pool ratio. The two source files name the same kind of quantity differently (max_stat_* vs simultaneous_*) and nothing records which family feeds which column of airport_comparisons.csv; that absence is what allowed the absolute family to be written into the relative columns in an earlier data drop. v1.2 needs a projection script binding each source explicitly to its target columns.",
+  "figure_7_status": "Resolved by the author decision of 2026-12-15 and re-exported. JFK keeps the B + C assignment; the figure now states the two simultaneous families separately rather than asserting that both contain 1. plot_review_workflow.py tests each family against the bundled table through year_spec keys review.absolute_interval_contains_one and review.relative_interval_contains_one. Both branches read from result files: linear from components/evidence_replay/inputs/target_comparisons.csv and components/documentation_evidence/inputs/relative_airport_simultaneous.csv (both families contain 1, as in v1.1), period from components/airport_review_figures/inputs_period/airport_comparisons.csv (absolute [0.9361, 2.1567] contains 1, relative [1.0017, 1.6837] does not). The branch-C criterion names the national-reference family explicitly; branch B is unchanged. The additional footer lines and the taller branch cards are conditioned on the two families actually disagreeing, so the linear render is unchanged from v1.1."
 }

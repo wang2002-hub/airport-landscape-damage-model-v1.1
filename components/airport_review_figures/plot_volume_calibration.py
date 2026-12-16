@@ -36,7 +36,7 @@ def run(paths,OUT):
      ax=axs[0,j];b=ax.get_position();fig.text(b.x0+b.width/2,.965,title,ha='center',fontsize=9,weight='bold')
     fig.legend(handles=[Line2D([],[],color=colors[0],marker='o',lw=0,ms=4,label='Observed'),Line2D([],[],color=colors[1],marker='s',lw=0,ms=4,label='Predicted')],loc='lower center',bbox_to_anchor=(.5,.025),ncol=2)
     fig.canvas.draw()
-    stem=OUT/'figS03_report_volume_calibration'
+    stem=OUT/'retired_v1_0_report_volume_calibration'
     require_matplotlib_panel_alignment(fig,axes=list(axs.ravel()),panel_ids=['A','B','C','D'],json_out=stem.with_suffix('.alignment.json'),overlay_svg=stem.with_suffix('.alignment.svg'),tolerance_pt=1.5,gutter_tolerance_pt=1.5,require_panel_labels=True,strict=True)
     fig.savefig(stem.with_suffix('.pdf'));fig.savefig(stem.with_suffix('.svg'))
     fig.savefig(stem.with_suffix('.png'),dpi=600);fig.savefig(stem.with_suffix('.tiff'),dpi=600,pil_kwargs={'compression':'tiff_lzw'})

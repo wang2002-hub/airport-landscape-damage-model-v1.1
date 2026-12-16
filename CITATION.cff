@@ -3,16 +3,25 @@ message: "Please cite this software when using the analysis code."
 type: software
 title: "Airport landscape damage model"
 authors:
-  - family-names: "Sheng"
-    given-names: "Yun"
   - family-names: "Wang"
     given-names: "Yangrui"
   - family-names: "Fang"
     given-names: "Xuedong"
+  - family-names: "Tang"
+    given-names: "Dewei"
+  - family-names: "Zhang"
+    given-names: "Xiaowen"
 abstract: "Modular analysis and reproducibility tools for national case mix models and local review of airport bird strike damage reports."
 keywords:
   - aviation safety
   - bird strikes
   - case mix
   - reproducibility
-version: "1.1"
+license: MIT
+license-url: "https://github.com/wang2002-hub/airport-landscape-damage-model-v1.1/blob/main/LICENSE"
+repository-code: "https://github.com/wang2002-hub/airport-landscape-damage-model-v1.1"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24150765"
+    description: "Concept DOI; resolves to the latest archived version."
+version: "1.2"

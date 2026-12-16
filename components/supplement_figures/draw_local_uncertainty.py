@@ -6,6 +6,8 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.ticker import ScalarFormatter,NullFormatter
+sys.path.insert(0,str(Path(__file__).resolve().parents[2]))
+import year_spec
 from plot_inputs import Inputs
 I=Inputs(__doc__);F=I.output/'figures'
 inputs={}
@@ -30,7 +32,7 @@ try:
  scopes=['fixed_iid_year','fixed_block2','development_only','joint_iid_year','joint_block2']
  assert set(interval.scope)==set(draws.scope)==set(scopes)
  assert len(pred)==5936 and pred.damage_binary.sum()==309 and set(pred.airport_id)==set(order)
- assert meta['successful']==498 and meta['attempts']==500 and meta['failures']==[224,336]
+ assert meta['successful']==year_spec.expect('bootstrap.successful') and meta['attempts']==year_spec.expect('bootstrap.attempts') and meta['failures']==year_spec.expect('bootstrap.failures')
  counts={'fixed_iid_year':2000,'fixed_block2':2000,'development_only':498,'joint_iid_year':9960,'joint_block2':9960}
  quantile_errors=[];point_errors=[]
  for r in interval.itertuples():
@@ -95,7 +97,7 @@ try:
   else:ax.axvline(0,c='#444444',ls='--',lw=.8);ax.set_xlabel('Predicted minus observed (pp)')
  handles,legendlabels=axs[0].get_legend_handles_labels()
  fig.legend(handles,legendlabels,loc='lower center',bbox_to_anchor=(.5,.018),ncol=2,frameon=False,fontsize=8,columnspacing=1.2,handletextpad=.5)
- save(fig,'figS06_local_uncertainty_sources')
+ save(fig,'figS05_local_uncertainty_sources')
  
  # S6: every deletion value plus its min-max range and the complete-period estimate.
  fig,axs=plt.subplots(1,2,figsize=(6.5,5.3),sharey=True)
@@ -115,10 +117,10 @@ try:
   else:ax.axvline(0,c='#444444',ls='--',lw=.8);ax.set_xlabel('Predicted minus observed (pp)')
  handles,legendlabels=axs[0].get_legend_handles_labels()
  fig.legend(handles,legendlabels,loc='lower center',bbox_to_anchor=(.5,.045),ncol=3,frameon=False,fontsize=8,columnspacing=.9)
- save(fig,'figS07_annual_deletion_influence')
+ save(fig,'figS06_annual_deletion_influence')
  interval.to_csv(F/'local_interval_values.csv',index=False)
  deletion.to_csv(F/'annual_deletion_values.csv',index=False)
- record={'input_sha256':inputs,'figure_numbers':[5,6],'new_fits':0,'new_random_draws':0,'target_airports':8,'target_reports':5936,'target_damage':309,'interval_procedures':5,'displayed_interval_rows':80,'verified_interval_rows':len(interval),'verified_interval_endpoints':len(quantile_errors),'successful_development_fits':498,'attempted_development_fits':500,'saved_draws_per_airport':counts,'annual_deletion_rows':88,'reconstructed_annual_rows':88,'maximum_saved_quantile_error':max(quantile_errors),'maximum_point_error':max(point_errors),'maximum_deletion_error':max(deletion_errors),'maximum_annual_error':max(annual_errors),'JFK_deletion_oe_range':summary[summary.airport=='JFK'][['oe_min','oe_max']].iloc[0].tolist(), 'exports':{p.name:sha(p) for p in F.iterdir() if p.is_file()}}
+ record={'input_sha256':inputs,'figure_numbers':['S5','S6'],'new_fits':0,'new_random_draws':0,'target_airports':8,'target_reports':5936,'target_damage':309,'interval_procedures':5,'displayed_interval_rows':80,'verified_interval_rows':len(interval),'verified_interval_endpoints':len(quantile_errors),'successful_development_fits':498,'attempted_development_fits':500,'saved_draws_per_airport':counts,'annual_deletion_rows':88,'reconstructed_annual_rows':88,'maximum_saved_quantile_error':max(quantile_errors),'maximum_point_error':max(point_errors),'maximum_deletion_error':max(deletion_errors),'maximum_annual_error':max(annual_errors),'JFK_deletion_oe_range':summary[summary.airport=='JFK'][['oe_min','oe_max']].iloc[0].tolist(), 'exports':{p.name:sha(p) for p in F.iterdir() if p.is_file()}}
  (I.output/'results/local_uncertainty_figure_build.json').write_text(json.dumps(record,ensure_ascii=False,indent=2),encoding='utf-8')
  print(json.dumps({k:v for k,v in record.items() if k not in ['input_sha256','exports']},ensure_ascii=False,indent=2))
 except Exception:

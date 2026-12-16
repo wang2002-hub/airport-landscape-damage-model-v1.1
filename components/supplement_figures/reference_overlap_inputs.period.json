@@ -1,0 +1,8 @@
+{
+ "paths": {
+  "national_funnel_limit_audit": "inputs_period/national_funnel_limit_audit.csv",
+  "national_funnel_width_sensitivity": "inputs_period/national_funnel_width_sensitivity.csv",
+  "funnel_dispersion_factors": "inputs_period/funnel_dispersion_factors.csv",
+  "reference_flag_overlap_sensitivity": "inputs_period/reference_flag_overlap_sensitivity.csv"
+ }
+}

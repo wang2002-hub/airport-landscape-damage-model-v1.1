@@ -42,7 +42,7 @@ for ax,m,title in zip(axs,['brier','logloss'],['A  Brier loss','B  Log loss']):
  for j,r in d.iterrows():ax.text(.98,y[j]+.33,f'Base {r["base_"+m]:.6f}',transform=ax.get_yaxis_transform(),ha='right',fontsize=9.5,color='#414a50')
  ax.text(.02,-.85,'Ev → EL',transform=ax.get_yaxis_transform(),color='#267e96',weight='bold',fontsize=10)
  ax.text(.02,4.25,'EB → EBL',transform=ax.get_yaxis_transform(),color='#a76a25',weight='bold',fontsize=10)
-values['national_landscape']=d.to_dict('records');save(fig,'figS11_national_landscape')
+values['national_landscape']=d.to_dict('records');save(fig,'figS10_national_landscape')
 
 a=read(P/'inputs/landscape_auxiliary_verified.csv');assert len(a)==8
 fig,axs=plt.subplots(2,1,figsize=(8.4,6.2),layout='constrained')
@@ -56,6 +56,6 @@ for ax,analysis,title in zip(axs,['seven_field_event_extension','static_2015_can
  ax.set(yticks=np.arange(4),yticklabels=lab,ylim=(3.6,-.65),xlabel='Change in Brier loss × 1,000',title=title)
  ax.axvline(0,c='gray',ls='--',lw=.8)
  for i,r in q.iterrows():ax.text(.98,i+.28,f'Base {r.base_brier:.6f}',transform=ax.get_yaxis_transform(),ha='right',fontsize=9.5,color='#414a50')
-values['auxiliary_landscape']=a.to_dict('records');save(fig,'figS12_additional_landscape')
+values['auxiliary_landscape']=a.to_dict('records');save(fig,'figS11_additional_landscape')
 
 (P/"plot_values.json").write_text(json.dumps({"inputs":inputs,"values":values},indent=2),encoding="utf-8")

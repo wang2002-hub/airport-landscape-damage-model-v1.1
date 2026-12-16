@@ -12,7 +12,7 @@ from model_config import ENV,SEED
 threadpool_limits(2)
 
 def feature_frame(d,scale=None,geo=True,bird=0,mode='level'):
-    num=pd.DataFrame(index=d.index);num['year']=(d.year.to_numpy(float)-2020)/5;num['month_sin']=d.month_sin.to_numpy(float);num['month_cos']=d.month_cos.to_numpy(float)
+    num=pd.DataFrame(index=d.index);_spec=os.environ.get('BIRDSTRIKE_YEAR_SPEC','linear');assert _spec in ('linear','period','categorical'),_spec;num['year']=(d.year.to_numpy(float)-2020)/5 if _spec!='categorical' else np.zeros(len(d));num['month_sin']=d.month_sin.to_numpy(float);num['month_cos']=d.month_cos.to_numpy(float)
     if scale:
         if mode=='ilr':
             from scipy.linalg import helmert
@@ -46,7 +46,8 @@ def feature_frame(d,scale=None,geo=True,bird=0,mode='level'):
                 for name in ENV:
                     col='impervious_mean_delta_common_pp' if name=='impervious_mean_pct' else name.replace('_fraction','_delta_common_pp')
                     num['change_'+name]=d[col+'__'+scale].to_numpy(float)/100
-    cats=['aircraft_mass_class','phase']+(['faa_region'] if geo else [])+(['bird_size_reported','number_struck_category'] if bird>=1 else [])+(['species_group'] if bird>=2 else [])
+    d=d.assign(coding_period=np.where(d.year<=2015,'2015',np.where(d.year==2016,'2016','2017+')),year_level=d.year.astype(int).astype(str))
+    cats=(['coding_period'] if _spec=='period' else ['year_level'] if _spec=='categorical' else [])+['aircraft_mass_class','phase']+(['faa_region'] if geo else [])+(['bird_size_reported','number_struck_category'] if bird>=1 else [])+(['species_group'] if bird>=2 else [])
     return num,d[cats].astype('string').fillna('Unknown')
 
 class Encoder:

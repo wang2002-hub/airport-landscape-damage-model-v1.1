@@ -1,0 +1,76 @@
+{
+  "inputs": {
+    "annual_composition": {
+      "path": "../../supporting_data/conditional_coding/annual_composition.csv",
+      "sha256": "2ecf312bdbeb51053d935286e3a70e698382848c587e42e9a76e42b8a336af60"
+    },
+    "annual_influence_by_year": {
+      "path": "../../supporting_data/annual_influence/annual_influence_by_year.csv",
+      "sha256": "8b5d88cb31b1a0a4e221c38277227f1d905574bda4f3e57c583e441c63a5b746"
+    },
+    "reporting_category_by_year": {
+      "path": "../../supporting_data/reporting_sources/reporting_category_by_year.csv",
+      "sha256": "ad318cdbfb39326d5468627cf69282b5dfe31ee11ee41a9d8a72b9127bb99bc0"
+    },
+    "report_volume_calibration": {
+      "path": "../../supporting_data/weighting_composition/report_volume_calibration.csv",
+      "sha256": "4da5fa4e25cc13aecc153e33989b258ae20e2632023d4db3db7ddf37178b61ac"
+    },
+    "coding_model_benchmarks": {
+      "path": "../../supporting_data/conditional_coding/coding_model_benchmarks.csv",
+      "sha256": "aeb2b74aa4be7e1525c0da84041d800be4bc59531f32254c0cae9fff620cd899"
+    },
+    "period_model_scores": {
+      "path": "../../supporting_data/conditional_coding/period_model_scores.csv",
+      "sha256": "bb24a6c4e27e20199ce74d004c9c9fc07656289ecb6a590b38a38440caa2e0a5"
+    },
+    "population_counts": {
+      "path": "../../supporting_data/validation_records/population_counts.csv",
+      "sha256": "4b6522312f15f390fab916420198f74b824e28421ebacc0c933decd110f0af90"
+    },
+    "national_performance": {
+      "path": "../../supporting_data/national_performance/national_performance.csv",
+      "sha256": "154c9260addbb5fe0346c61e7efeb06ef36b74e7bd6cedf5b460f079ed264b08"
+    },
+    "national_extent_dispersion": {
+      "path": "../../supporting_data/national_endpoints/national_extent_dispersion.csv",
+      "sha256": "21857d785afb4818906847e75761ab140818977261013e30ec22fb56bea8d6be"
+    },
+    "national_summary": {
+      "path": "../../components/national_profile_figures/inputs_period/national_summary.csv",
+      "sha256": "7e295eeba423bb362ea79e029498bb595aa164b308d03c5dbd8d8e521520057e"
+    },
+    "national_profiles": {
+      "path": "../../components/national_profile_figures/inputs_period/national_profiles.csv",
+      "sha256": "4969f114ba28992bbace6a0620ea6dae37c2696e368083a4bd17a7aaf8f9f355"
+    },
+    "target_absolute": {
+      "path": "../../supporting_data/target_comparisons/target_absolute_counts_and_intervals.csv",
+      "sha256": "b09cf2f07b9af141d0bc2fc8479e310273754b69e0036b42f980d661ba2a4854"
+    },
+    "target_relative": {
+      "path": "../../supporting_data/target_comparisons/target_relative_comparisons.csv",
+      "sha256": "7762921013ae80f7f6cf52925a19e6827da753f77b242919d23fe2557e8ef157"
+    },
+    "extent_points": {
+      "path": "../../supporting_data/extent_partition/extent_decomposition_points.csv",
+      "sha256": "a716d070fb5453a8eefe1cc729871796fd2378e83a907f2c7e9db8642b4b2bb0"
+    },
+    "extent_intervals": {
+      "path": "../../supporting_data/extent_partition/extent_decomposition_intervals.csv",
+      "sha256": "6d4194bf527a553487eec9c7d4af8f70de4bd5e50a903556f776bc6149f664a3"
+    },
+    "extent_simultaneous": {
+      "path": "../../supporting_data/extent_partition/extent_simultaneous_intervals.csv",
+      "sha256": "d93c0fc0af2171744c29d6f7f49b67e7b104632ecb0dc2e9432fd5aceb6e499e"
+    },
+    "coding_standardization": {
+      "path": "../../supporting_data/reporting_sources/reporting_coding_standardization.csv",
+      "sha256": "729c044be5ed2efbb8591464006cf6e4184559ddec7f61a9577adfb570ffb231"
+    },
+    "airport_comparisons": {
+      "path": "../../components/airport_review_figures/inputs_period/airport_comparisons.csv",
+      "sha256": "827ca2360c99a0bdfbdc8b9e077924426ab6a0a19c6656dfa1e28d674beaea18"
+    }
+  }
+}

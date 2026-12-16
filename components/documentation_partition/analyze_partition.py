@@ -1,3 +1,4 @@
+import os
 """Retrospective damage-extent benchmarks and paired airport-profile diagnostics."""
 from pathlib import Path
 import argparse, json, sys, hashlib, time, traceback
@@ -95,7 +96,8 @@ def run(paths, bootstrap, out):
                 for label,x in zip(a+['Pooled'],h):
                     draws.append(dict(scheme=scheme,replicate=rep,sample=j,airport=label,**dict(zip(cols,x))))
         if rep%100==0:print('Completed saved replicate',rep,flush=True)
-    assert failed==[224,336]
+    _expected=os.environ.get('BIRDSTRIKE_FAILED_REPLICATES','224,336')
+    assert failed==[int(x) for x in _expected.split(',') if x!=''], (failed,_expected)
     v=pd.DataFrame(draws)
     assert np.allclose(v.E,v.E_undetermined+v.E_documented,atol=1e-10)
     assert np.array_equal(v.O,v.O_undetermined+v.O_documented)

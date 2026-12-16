@@ -1,0 +1,628 @@
+file,year_specification,basis
+supporting_data/annual_influence/README.txt,descriptive,carries no fit-dependent quantity
+supporting_data/annual_influence/annual_influence_by_year.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/annual_influence/annual_influence_deletions.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/annual_influence/annual_influence_display.csv,descriptive,carries no fit-dependent quantity
+supporting_data/annual_influence/annual_influence_display_definition.json,descriptive,carries no fit-dependent quantity
+supporting_data/annual_influence/annual_influence_ranges.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/annual_influence/reference_namespace.json,descriptive,carries no fit-dependent quantity
+supporting_data/canopy_context/README.md,descriptive,carries no fit-dependent quantity
+supporting_data/canopy_context/canopy_context_source_tables.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/canopy_context/landscape_variation_display.csv,descriptive,carries no fit-dependent quantity
+supporting_data/canopy_context/measurement_context.json,descriptive,carries no fit-dependent quantity
+supporting_data/canopy_context/multiscale_landscape_variation.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/canopy_context/reference_namespace.json,descriptive,carries no fit-dependent quantity
+supporting_data/canopy_context/static_canopy_contrasts.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/canopy_context/target_canopy_context.csv,descriptive,carries no fit-dependent quantity
+supporting_data/canopy_increments/README.txt,descriptive,carries no fit-dependent quantity
+supporting_data/canopy_increments/canopy_increment_display.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/canopy_increments/canopy_increment_display_definition.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/canopy_increments/canopy_increment_metadata.json,descriptive,carries no fit-dependent quantity
+supporting_data/canopy_increments/canopy_increment_metrics.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/canopy_increments/reference_namespace.json,descriptive,carries no fit-dependent quantity
+supporting_data/coding_loss_comparison/README.txt,descriptive,carries no fit-dependent quantity
+supporting_data/coding_loss_comparison/coding_loss_layout.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/coding_loss_comparison/coding_loss_source_displays.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/coding_loss_comparison/coding_overall_display.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/coding_loss_comparison/coding_period_display.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/coding_loss_comparison/reference_namespace.json,descriptive,carries no fit-dependent quantity
+supporting_data/conditional_coding/README.md,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/conditional_coding/analysis_protocol.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/conditional_coding/annual_coding_display.csv,descriptive,carries no fit-dependent quantity
+supporting_data/conditional_coding/annual_composition.csv,invariant,"identical under both specifications, checked against the period output"
+supporting_data/conditional_coding/annual_prediction_diagnostics.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/conditional_coding/coding_losses_display.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/conditional_coding/coding_model_benchmarks.csv,invariant,"identical under both specifications, checked against the period output"
+supporting_data/conditional_coding/coding_model_fit.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/conditional_coding/coding_periods_display.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/conditional_coding/damage_subtype_decomposition.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/conditional_coding/display_definitions.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/conditional_coding/period_model_scores.csv,invariant,"identical under both specifications, checked against the period output"
+supporting_data/conditional_coding/reference_namespace.json,descriptive,carries no fit-dependent quantity
+supporting_data/conditional_coding/subtypes_display.csv,descriptive,carries no fit-dependent quantity
+supporting_data/conditional_profiles/README.md,descriptive,carries no fit-dependent quantity
+supporting_data/conditional_profiles/conditional_exceedances.csv,period,regenerated from the v1.2 period outputs
+supporting_data/conditional_profiles/conditional_profile_metadata.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/conditional_profiles/dispersion_sensitivity.csv,period,regenerated from the v1.2 period outputs
+supporting_data/conditional_profiles/display_coverage.csv,period,regenerated from the v1.2 period outputs
+supporting_data/conditional_profiles/display_definitions.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/conditional_profiles/national_conditional_profiles.csv,period,regenerated from the v1.2 period outputs
+supporting_data/conditional_profiles/national_conditional_summary.csv,period,regenerated from the v1.2 period outputs
+supporting_data/conditional_profiles/national_width_sensitivity.csv,period,regenerated from the v1.2 period outputs
+supporting_data/conditional_profiles/reference_namespace.json,descriptive,carries no fit-dependent quantity
+supporting_data/conditional_profiles/target_conditional_ranges.csv,period,regenerated from the v1.2 period outputs
+supporting_data/conditional_profiles/target_ranges_full.csv,period,regenerated from the v1.2 period outputs
+supporting_data/conditional_ranks/README.md,descriptive,carries no fit-dependent quantity
+supporting_data/conditional_ranks/conditional_effects_and_external_ratios.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/conditional_ranks/conditional_effects_and_ranks.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/conditional_ranks/conditional_fit_metadata.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/conditional_ranks/conditional_fit_optimization.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/conditional_ranks/conditional_rank_input_record.json,descriptive,carries no fit-dependent quantity
+supporting_data/conditional_ranks/display_definition.json,descriptive,carries no fit-dependent quantity
+supporting_data/conditional_ranks/interpretation_metadata.json,descriptive,carries no fit-dependent quantity
+supporting_data/conditional_ranks/reference_namespace.json,descriptive,carries no fit-dependent quantity
+supporting_data/conditional_ranks/target_effects_and_ranks.csv,descriptive,carries no fit-dependent quantity
+supporting_data/environmental_measurements/README.md,descriptive,carries no fit-dependent quantity
+supporting_data/environmental_measurements/display_definitions.json,descriptive,carries no fit-dependent quantity
+supporting_data/environmental_measurements/landcover_codes.csv,descriptive,carries no fit-dependent quantity
+supporting_data/environmental_measurements/measurement_definitions.json,descriptive,carries no fit-dependent quantity
+supporting_data/environmental_measurements/model_configurations/spatial_1_glmm_EBL_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/spatial_1_glmm_EB_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/spatial_1_glmm_EL_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/spatial_1_glmm_E_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/spatial_1_hgb_EBL_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/spatial_1_hgb_EB_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/spatial_1_hgb_EL_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/spatial_1_hgb_E_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/spatial_2_glmm_EBL_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/spatial_2_glmm_EB_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/spatial_2_glmm_EL_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/spatial_2_glmm_E_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/spatial_2_hgb_EBL_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/spatial_2_hgb_EB_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/spatial_2_hgb_EL_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/spatial_2_hgb_E_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/spatial_3_glmm_EBL_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/spatial_3_glmm_EB_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/spatial_3_glmm_EL_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/spatial_3_glmm_E_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/spatial_3_hgb_EBL_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/spatial_3_hgb_EB_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/spatial_3_hgb_EL_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/spatial_3_hgb_E_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/spatial_4_glmm_EBL_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/spatial_4_glmm_EB_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/spatial_4_glmm_EL_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/spatial_4_glmm_E_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/spatial_4_hgb_EBL_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/spatial_4_hgb_EB_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/spatial_4_hgb_EL_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/spatial_4_hgb_E_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/spatial_5_glmm_EBL_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/spatial_5_glmm_EB_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/spatial_5_glmm_EL_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/spatial_5_glmm_E_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/spatial_5_hgb_EBL_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/spatial_5_hgb_EB_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/spatial_5_hgb_EL_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/spatial_5_hgb_E_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/temporal_0_glmm_EBL_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/temporal_0_glmm_EB_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/temporal_0_glmm_EL_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/temporal_0_glmm_E_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/temporal_0_hgb_EBL_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/temporal_0_hgb_EB_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/temporal_0_hgb_EL_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/model_configurations/temporal_0_hgb_E_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/reference_namespace.json,descriptive,carries no fit-dependent quantity
+supporting_data/environmental_measurements/selected_configurations.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/environmental_measurements/selected_representation_display.csv,descriptive,carries no fit-dependent quantity
+supporting_data/environmental_measurements/selected_representation_table.json,descriptive,carries no fit-dependent quantity
+supporting_data/event_information_comparisons/README.md,descriptive,carries no fit-dependent quantity
+supporting_data/event_information_comparisons/absolute_display.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/event_information_comparisons/auxiliary_contrasts.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/event_information_comparisons/auxiliary_metrics.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/event_information_comparisons/display_definitions.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/event_information_comparisons/four_field_configurations/glmm_EBL_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/event_information_comparisons/four_field_configurations/glmm_EB_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/event_information_comparisons/four_field_configurations/glmm_EL_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/event_information_comparisons/four_field_configurations/glmm_E_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/event_information_comparisons/four_field_configurations/hgb_EBL_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/event_information_comparisons/four_field_configurations/hgb_EB_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/event_information_comparisons/four_field_configurations/hgb_EL_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/event_information_comparisons/four_field_configurations/hgb_E_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/event_information_comparisons/increment_display.csv,descriptive,carries no fit-dependent quantity
+supporting_data/event_information_comparisons/reference_namespace.json,descriptive,carries no fit-dependent quantity
+supporting_data/event_information_comparisons/seven_field_configurations/glmm_EBL_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/event_information_comparisons/seven_field_configurations/glmm_EB_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/event_information_comparisons/seven_field_configurations/glmm_EL_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/event_information_comparisons/seven_field_configurations/glmm_E_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/event_information_comparisons/seven_field_configurations/hgb_EBL_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/event_information_comparisons/seven_field_configurations/hgb_EB_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/event_information_comparisons/seven_field_configurations/hgb_EL_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/event_information_comparisons/seven_field_configurations/hgb_E_config.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/event_information_comparisons/seven_field_contrasts.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/event_information_comparisons/seven_field_metrics.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/event_information_comparisons/seven_field_predictions/glmm_EBL_predictions.parquet,descriptive,carries no fit-dependent quantity
+supporting_data/event_information_comparisons/seven_field_predictions/glmm_EB_predictions.parquet,descriptive,carries no fit-dependent quantity
+supporting_data/event_information_comparisons/seven_field_predictions/glmm_EL_predictions.parquet,descriptive,carries no fit-dependent quantity
+supporting_data/event_information_comparisons/seven_field_predictions/glmm_E_predictions.parquet,descriptive,carries no fit-dependent quantity
+supporting_data/event_information_comparisons/seven_field_predictions/hgb_EBL_predictions.parquet,descriptive,carries no fit-dependent quantity
+supporting_data/event_information_comparisons/seven_field_predictions/hgb_EB_predictions.parquet,descriptive,carries no fit-dependent quantity
+supporting_data/event_information_comparisons/seven_field_predictions/hgb_EL_predictions.parquet,descriptive,carries no fit-dependent quantity
+supporting_data/event_information_comparisons/seven_field_predictions/hgb_E_predictions.parquet,descriptive,carries no fit-dependent quantity
+supporting_data/evidence_navigation/evidence_map.csv,descriptive,carries no fit-dependent quantity
+supporting_data/extent_partition/README.md,descriptive,carries no fit-dependent quantity
+supporting_data/extent_partition/allocation_sensitivity_display.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/extent_partition/coding_stratum_fallbacks.csv,period,regenerated from the v1.2 period outputs
+supporting_data/extent_partition/display_definitions.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/extent_partition/documented_display.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/extent_partition/extent_decomposition_intervals.csv,period,regenerated from the v1.2 period outputs
+supporting_data/extent_partition/extent_decomposition_points.csv,period,regenerated from the v1.2 period outputs
+supporting_data/extent_partition/extent_simultaneous_intervals.csv,period,regenerated from the v1.2 period outputs
+supporting_data/extent_partition/partition_metadata.json,descriptive,carries no fit-dependent quantity
+supporting_data/extent_partition/reference_namespace.json,descriptive,carries no fit-dependent quantity
+supporting_data/extent_partition/undetermined_display.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/input_distributions/README.md,descriptive,carries no fit-dependent quantity
+supporting_data/input_distributions/categorical_distributions_by_population.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/input_distributions/categorical_inputs.csv,descriptive,carries no fit-dependent quantity
+supporting_data/input_distributions/display_definitions.json,descriptive,carries no fit-dependent quantity
+supporting_data/input_distributions/input_metadata.json,descriptive,carries no fit-dependent quantity
+supporting_data/input_distributions/numeric_distributions_by_population.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/input_distributions/numeric_inputs.csv,descriptive,carries no fit-dependent quantity
+supporting_data/input_distributions/population_counts.csv,invariant,"identical under both specifications, checked against the period output"
+supporting_data/input_distributions/predictor_dictionary.csv,descriptive,carries no fit-dependent quantity
+supporting_data/input_distributions/predictor_missingness_all_airports.csv,descriptive,carries no fit-dependent quantity
+supporting_data/input_distributions/predictor_missingness_by_population.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/input_distributions/reference_namespace.json,descriptive,carries no fit-dependent quantity
+supporting_data/input_distributions/report_collections.csv,descriptive,carries no fit-dependent quantity
+supporting_data/input_distributions/unavailable_inputs.csv,descriptive,carries no fit-dependent quantity
+supporting_data/landscape_increment_comparisons/README.md,descriptive,carries no fit-dependent quantity
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_000.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_001.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_002.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_003.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_004.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_005.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_006.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_007.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_008.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_009.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_010.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_011.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_012.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_013.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_014.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_015.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_016.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_017.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_018.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_019.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_020.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_021.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_022.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_023.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_024.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_025.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_026.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_027.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_028.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_029.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_030.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_031.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_032.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_033.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_034.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_035.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_036.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_037.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_038.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_039.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_040.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_041.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_042.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_043.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_044.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_045.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_046.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_047.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_048.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_049.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_050.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_051.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_052.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_053.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_054.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_055.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_056.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_057.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_058.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_059.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_060.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_061.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_062.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_063.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_064.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_065.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_066.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_067.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_068.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_069.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_070.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_071.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_072.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_073.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_074.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_075.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_076.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_077.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_078.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_079.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_080.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_081.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_082.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_083.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_084.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_085.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_086.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_087.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_088.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_089.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_090.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_091.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_092.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_093.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_094.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_095.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_096.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_097.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_098.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_099.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_100.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_101.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_102.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_103.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_104.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_105.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_106.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_107.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_108.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_109.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_110.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_111.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_112.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_113.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_114.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_115.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_116.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_117.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_118.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_119.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_120.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_121.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_122.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_123.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_124.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_125.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_126.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_127.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_128.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_129.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_130.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_131.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_132.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_133.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_134.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_135.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_136.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_137.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_138.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_139.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_140.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_141.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_142.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_143.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_144.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_145.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_146.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_147.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_148.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_149.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_150.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_151.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_152.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_153.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_154.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_155.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_156.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_157.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_158.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_159.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_160.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_161.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_162.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_163.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_164.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_165.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_166.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_167.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_168.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_169.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_170.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_171.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_172.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_173.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_174.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_175.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_176.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_177.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_178.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_179.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_180.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_181.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_182.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_183.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_184.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_185.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_186.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_187.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_188.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_189.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_190.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_191.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_192.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_193.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_194.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_195.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_196.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_197.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_198.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_attempts/attempt_199.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/development_display.csv,descriptive,carries no fit-dependent quantity
+supporting_data/landscape_increment_comparisons/development_scope.json,descriptive,carries no fit-dependent quantity
+supporting_data/landscape_increment_comparisons/display_definitions.json,descriptive,carries no fit-dependent quantity
+supporting_data/landscape_increment_comparisons/landscape_local_verified.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/landscape_national_verified.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/landscape_pipeline_failure_inventory.json,descriptive,carries no fit-dependent quantity
+supporting_data/landscape_increment_comparisons/landscape_pipeline_intervals_verified.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/landscape_pipeline_selected_scales.csv,descriptive,carries no fit-dependent quantity
+supporting_data/landscape_increment_comparisons/local_display.csv,descriptive,carries no fit-dependent quantity
+supporting_data/landscape_increment_comparisons/national_display.csv,descriptive,carries no fit-dependent quantity
+supporting_data/landscape_increment_comparisons/paired_gains.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/landscape_increment_comparisons/reference_namespace.json,descriptive,carries no fit-dependent quantity
+supporting_data/local_comparisons/README.md,descriptive,carries no fit-dependent quantity
+supporting_data/local_comparisons/display_definitions.json,descriptive,carries no fit-dependent quantity
+supporting_data/local_comparisons/enhanced_count_display.csv,descriptive,carries no fit-dependent quantity
+supporting_data/local_comparisons/input_support_display.csv,descriptive,carries no fit-dependent quantity
+supporting_data/local_comparisons/local_comparison_metadata.json,descriptive,carries no fit-dependent quantity
+supporting_data/local_comparisons/local_input_support.csv,descriptive,carries no fit-dependent quantity
+supporting_data/local_comparisons/local_model_metrics.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/local_comparisons/local_paired_losses.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/local_comparisons/paired_loss_display.csv,descriptive,carries no fit-dependent quantity
+supporting_data/local_comparisons/primary_count_display.csv,descriptive,carries no fit-dependent quantity
+supporting_data/local_comparisons/reference_namespace.json,descriptive,carries no fit-dependent quantity
+supporting_data/national_endpoints/README.md,descriptive,carries no fit-dependent quantity
+supporting_data/national_endpoints/dispersion_display.csv,period,regenerated from the v1.2 period outputs
+supporting_data/national_endpoints/display_definition.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/national_endpoints/national_crossfit_coding_rates.csv,invariant,"identical under both specifications, checked against the period output"
+supporting_data/national_endpoints/national_endpoint_metadata.json,descriptive,carries no fit-dependent quantity
+supporting_data/national_endpoints/national_extent_dispersion.csv,period,regenerated from the v1.2 period outputs
+supporting_data/national_endpoints/national_extent_profiles.csv,period,regenerated from the v1.2 period outputs
+supporting_data/national_endpoints/reference_namespace.json,descriptive,carries no fit-dependent quantity
+supporting_data/national_performance/README.md,descriptive,carries no fit-dependent quantity
+supporting_data/national_performance/diagnostic_calibration.csv,descriptive,carries no fit-dependent quantity
+supporting_data/national_performance/display_definitions.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/national_performance/national_performance.csv,period,regenerated from the v1.2 period outputs
+supporting_data/national_performance/paired_national_losses.csv,descriptive,carries no fit-dependent quantity
+supporting_data/national_performance/performance_metadata.json,descriptive,carries no fit-dependent quantity
+supporting_data/national_performance/reference_namespace.json,descriptive,carries no fit-dependent quantity
+supporting_data/outcome_map_sensitivities/README.md,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/outcome_map_sensitivities/configurations/buffer50_E.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/outcome_map_sensitivities/configurations/buffer50_EB.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/outcome_map_sensitivities/configurations/buffer50_EBL.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/outcome_map_sensitivities/configurations/buffer50_EL.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/outcome_map_sensitivities/configurations/contemporary2016_E.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/outcome_map_sensitivities/configurations/contemporary2016_EB.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/outcome_map_sensitivities/configurations/contemporary2016_EBL.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/outcome_map_sensitivities/configurations/contemporary2016_EL.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/outcome_map_sensitivities/configurations/exclude_M_question_E.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/outcome_map_sensitivities/configurations/exclude_M_question_EB.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/outcome_map_sensitivities/configurations/exclude_M_question_EBL.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/outcome_map_sensitivities/configurations/exclude_M_question_EL.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/outcome_map_sensitivities/configurations/fixed2015_E.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/outcome_map_sensitivities/configurations/fixed2015_EB.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/outcome_map_sensitivities/configurations/fixed2015_EBL.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/outcome_map_sensitivities/configurations/fixed2015_EL.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/outcome_map_sensitivities/configurations/ilr_E.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/outcome_map_sensitivities/configurations/ilr_EB.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/outcome_map_sensitivities/configurations/ilr_EBL.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/outcome_map_sensitivities/configurations/ilr_EL.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/outcome_map_sensitivities/configurations/label70_E.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/outcome_map_sensitivities/configurations/label70_EB.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/outcome_map_sensitivities/configurations/label70_EBL.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/outcome_map_sensitivities/configurations/label70_EL.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/outcome_map_sensitivities/configurations/label80_E.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/outcome_map_sensitivities/configurations/label80_EB.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/outcome_map_sensitivities/configurations/label80_EBL.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/outcome_map_sensitivities/configurations/label80_EL.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/outcome_map_sensitivities/configurations/lagged_E.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/outcome_map_sensitivities/configurations/lagged_EB.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/outcome_map_sensitivities/configurations/lagged_EBL.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/outcome_map_sensitivities/configurations/lagged_EL.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/outcome_map_sensitivities/display_definitions.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/outcome_map_sensitivities/national_display.csv,descriptive,carries no fit-dependent quantity
+supporting_data/outcome_map_sensitivities/pooled_target_display.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/outcome_map_sensitivities/predictions/buffer50_E.parquet,descriptive,carries no fit-dependent quantity
+supporting_data/outcome_map_sensitivities/predictions/buffer50_EB.parquet,descriptive,carries no fit-dependent quantity
+supporting_data/outcome_map_sensitivities/predictions/buffer50_EBL.parquet,descriptive,carries no fit-dependent quantity
+supporting_data/outcome_map_sensitivities/predictions/buffer50_EL.parquet,descriptive,carries no fit-dependent quantity
+supporting_data/outcome_map_sensitivities/predictions/contemporary2016_E.parquet,descriptive,carries no fit-dependent quantity
+supporting_data/outcome_map_sensitivities/predictions/contemporary2016_EB.parquet,descriptive,carries no fit-dependent quantity
+supporting_data/outcome_map_sensitivities/predictions/contemporary2016_EBL.parquet,descriptive,carries no fit-dependent quantity
+supporting_data/outcome_map_sensitivities/predictions/contemporary2016_EL.parquet,descriptive,carries no fit-dependent quantity
+supporting_data/outcome_map_sensitivities/predictions/exclude_M_question_E.parquet,descriptive,carries no fit-dependent quantity
+supporting_data/outcome_map_sensitivities/predictions/exclude_M_question_EB.parquet,descriptive,carries no fit-dependent quantity
+supporting_data/outcome_map_sensitivities/predictions/exclude_M_question_EBL.parquet,descriptive,carries no fit-dependent quantity
+supporting_data/outcome_map_sensitivities/predictions/exclude_M_question_EL.parquet,descriptive,carries no fit-dependent quantity
+supporting_data/outcome_map_sensitivities/predictions/fixed2015_E.parquet,descriptive,carries no fit-dependent quantity
+supporting_data/outcome_map_sensitivities/predictions/fixed2015_EB.parquet,descriptive,carries no fit-dependent quantity
+supporting_data/outcome_map_sensitivities/predictions/fixed2015_EBL.parquet,descriptive,carries no fit-dependent quantity
+supporting_data/outcome_map_sensitivities/predictions/fixed2015_EL.parquet,descriptive,carries no fit-dependent quantity
+supporting_data/outcome_map_sensitivities/predictions/ilr_E.parquet,descriptive,carries no fit-dependent quantity
+supporting_data/outcome_map_sensitivities/predictions/ilr_EB.parquet,descriptive,carries no fit-dependent quantity
+supporting_data/outcome_map_sensitivities/predictions/ilr_EBL.parquet,descriptive,carries no fit-dependent quantity
+supporting_data/outcome_map_sensitivities/predictions/ilr_EL.parquet,descriptive,carries no fit-dependent quantity
+supporting_data/outcome_map_sensitivities/predictions/label70_E.parquet,descriptive,carries no fit-dependent quantity
+supporting_data/outcome_map_sensitivities/predictions/label70_EB.parquet,descriptive,carries no fit-dependent quantity
+supporting_data/outcome_map_sensitivities/predictions/label70_EBL.parquet,descriptive,carries no fit-dependent quantity
+supporting_data/outcome_map_sensitivities/predictions/label70_EL.parquet,descriptive,carries no fit-dependent quantity
+supporting_data/outcome_map_sensitivities/predictions/label80_E.parquet,descriptive,carries no fit-dependent quantity
+supporting_data/outcome_map_sensitivities/predictions/label80_EB.parquet,descriptive,carries no fit-dependent quantity
+supporting_data/outcome_map_sensitivities/predictions/label80_EBL.parquet,descriptive,carries no fit-dependent quantity
+supporting_data/outcome_map_sensitivities/predictions/label80_EL.parquet,descriptive,carries no fit-dependent quantity
+supporting_data/outcome_map_sensitivities/predictions/lagged_E.parquet,descriptive,carries no fit-dependent quantity
+supporting_data/outcome_map_sensitivities/predictions/lagged_EB.parquet,descriptive,carries no fit-dependent quantity
+supporting_data/outcome_map_sensitivities/predictions/lagged_EBL.parquet,descriptive,carries no fit-dependent quantity
+supporting_data/outcome_map_sensitivities/predictions/lagged_EL.parquet,descriptive,carries no fit-dependent quantity
+supporting_data/outcome_map_sensitivities/reference_namespace.json,descriptive,carries no fit-dependent quantity
+supporting_data/outcome_map_sensitivities/scenario_membership_verified.json,descriptive,carries no fit-dependent quantity
+supporting_data/outcome_map_sensitivities/scenario_names.json,descriptive,carries no fit-dependent quantity
+supporting_data/outcome_map_sensitivities/sensitivity_paired.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/outcome_map_sensitivities/sensitivity_performance.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/outcome_map_sensitivities/target_distance_audit.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/outcome_restriction/README.md,descriptive,carries no fit-dependent quantity
+supporting_data/outcome_restriction/display_definition.json,descriptive,carries no fit-dependent quantity
+supporting_data/outcome_restriction/extent_population_and_refit.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/outcome_restriction/reference_namespace.json,descriptive,carries no fit-dependent quantity
+supporting_data/outcome_restriction/restriction_display.csv,descriptive,carries no fit-dependent quantity
+supporting_data/recorded_consequences/README.md,descriptive,carries no fit-dependent quantity
+supporting_data/recorded_consequences/consequence_amounts_display.csv,descriptive,carries no fit-dependent quantity
+supporting_data/recorded_consequences/consequence_completeness.csv,descriptive,carries no fit-dependent quantity
+supporting_data/recorded_consequences/consequence_counts_display.csv,descriptive,carries no fit-dependent quantity
+supporting_data/recorded_consequences/data_dimensions_display.csv,descriptive,carries no fit-dependent quantity
+supporting_data/recorded_consequences/display_definitions.json,descriptive,carries no fit-dependent quantity
+supporting_data/recorded_consequences/flight_effect_counts.csv,descriptive,carries no fit-dependent quantity
+supporting_data/recorded_consequences/recorded_amounts.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/recorded_consequences/reference_namespace.json,descriptive,carries no fit-dependent quantity
+supporting_data/recorded_consequences/source_inventory_snapshot.csv,descriptive,carries no fit-dependent quantity
+supporting_data/recorded_consequences/source_inventory_summary.json,descriptive,carries no fit-dependent quantity
+supporting_data/reference_agreement/README.md,descriptive,carries no fit-dependent quantity
+supporting_data/reference_agreement/agreement_metadata.json,descriptive,carries no fit-dependent quantity
+supporting_data/reference_agreement/common_subset_membership.csv,period,regenerated from the v1.2 period outputs
+supporting_data/reference_agreement/common_subset_pairwise.csv,period,regenerated from the v1.2 period outputs
+supporting_data/reference_agreement/correlation_matrix.md,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/reference_agreement/display_definitions.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/reference_agreement/exceedance_overlap_display.csv,period,regenerated from the v1.2 period outputs
+supporting_data/reference_agreement/exceedance_set_overlap.csv,period,regenerated from the v1.2 period outputs
+supporting_data/reference_agreement/full_population_spearman_matrix.csv,period,regenerated from the v1.2 period outputs
+supporting_data/reference_agreement/national_reference_profiles.csv,period,regenerated from the v1.2 period outputs
+supporting_data/reference_agreement/national_width_sensitivity.csv,period,regenerated from the v1.2 period outputs
+supporting_data/reference_agreement/ordering_display.csv,period,regenerated from the v1.2 period outputs
+supporting_data/reference_agreement/ordinary_hierarchical_profiles.csv,period,regenerated from the v1.2 period outputs
+supporting_data/reference_agreement/rank_concordance.csv,period,regenerated from the v1.2 period outputs
+supporting_data/reference_agreement/reference_namespace.json,descriptive,carries no fit-dependent quantity
+supporting_data/reference_agreement/spearman_matrix_display.csv,period,regenerated from the v1.2 period outputs
+supporting_data/reference_implementation/code_sources.json,descriptive,carries no fit-dependent quantity
+supporting_data/reference_implementation/implementation_details.md,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/reference_registry/README.md,descriptive,carries no fit-dependent quantity
+supporting_data/reference_registry/document_citation_map.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/reference_registry/document_citation_map.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/reference_registry/reference_registry.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/reporting_boundaries/README.txt,descriptive,carries no fit-dependent quantity
+supporting_data/reporting_boundaries/reference_namespace.json,descriptive,carries no fit-dependent quantity
+supporting_data/reporting_boundaries/reporting_boundaries.csv,descriptive,carries no fit-dependent quantity
+supporting_data/reporting_boundaries/reporting_boundary_definition.json,descriptive,carries no fit-dependent quantity
+supporting_data/reporting_correspondence/selected_item_map.json,descriptive,carries no fit-dependent quantity
+supporting_data/reporting_correspondence/tripod_ai_correspondence.csv,descriptive,carries no fit-dependent quantity
+supporting_data/reporting_correspondence/tripod_cluster_correspondence.csv,descriptive,carries no fit-dependent quantity
+supporting_data/reporting_sources/README.md,descriptive,carries no fit-dependent quantity
+supporting_data/reporting_sources/coding_standardization_display.csv,descriptive,carries no fit-dependent quantity
+supporting_data/reporting_sources/coding_support.json,descriptive,carries no fit-dependent quantity
+supporting_data/reporting_sources/coding_support.md,descriptive,carries no fit-dependent quantity
+supporting_data/reporting_sources/coding_support_display.csv,descriptive,carries no fit-dependent quantity
+supporting_data/reporting_sources/display_definitions.json,descriptive,carries no fit-dependent quantity
+supporting_data/reporting_sources/jfk_strata_display.csv,descriptive,carries no fit-dependent quantity
+supporting_data/reporting_sources/reference_namespace.json,descriptive,carries no fit-dependent quantity
+supporting_data/reporting_sources/reporting_category_by_year.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/reporting_sources/reporting_category_composition.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/reporting_sources/reporting_coding_standardization.csv,invariant,"identical under both specifications, checked against the period output"
+supporting_data/reporting_sources/reporting_coding_support_cells.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/reporting_sources/reporting_population_audit.csv,descriptive,carries no fit-dependent quantity
+supporting_data/reporting_sources/reporting_prediction_populations.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/reporting_sources/reporting_stratified_oe.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/reporting_sources/source_final_display.csv,descriptive,carries no fit-dependent quantity
+supporting_data/reporting_sources/source_labels_display.csv,descriptive,carries no fit-dependent quantity
+supporting_data/review_periods/README.md,descriptive,carries no fit-dependent quantity
+supporting_data/review_periods/annual_deletion_ranges.csv,descriptive,carries no fit-dependent quantity
+supporting_data/review_periods/local_ebl_performance.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/review_periods/local_ordinary_reference.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/review_periods/recent_model_comparisons.csv,descriptive,carries no fit-dependent quantity
+supporting_data/review_periods/recent_primary_magnitudes.csv,descriptive,carries no fit-dependent quantity
+supporting_data/review_periods/reference_namespace.json,descriptive,carries no fit-dependent quantity
+supporting_data/review_periods/review_period_source_tables.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/source_computation/README.md,descriptive,carries no fit-dependent quantity
+supporting_data/source_computation/computational_resources.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/source_computation/execution_inventory.csv,descriptive,carries no fit-dependent quantity
+supporting_data/source_computation/reference_namespace.json,descriptive,carries no fit-dependent quantity
+supporting_data/source_computation/source_computation_tables.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/source_computation/source_replay_methods.md,descriptive,carries no fit-dependent quantity
+supporting_data/source_computation/source_roles.csv,descriptive,carries no fit-dependent quantity
+supporting_data/source_computation/source_timing_and_replay_scope.json,descriptive,carries no fit-dependent quantity
+supporting_data/specification_labels/README.md,descriptive,carries no fit-dependent quantity
+supporting_data/specification_labels/specification_labels.json,descriptive,carries no fit-dependent quantity
+supporting_data/table_reference_index/README.md,descriptive,carries no fit-dependent quantity
+supporting_data/table_reference_index/record_index.json,period,regenerated from the v1.2 period outputs
+supporting_data/target_comparisons/README.md,descriptive,carries no fit-dependent quantity
+supporting_data/target_comparisons/interval_comparisons.json,descriptive,carries no fit-dependent quantity
+supporting_data/target_comparisons/interval_comparisons.md,descriptive,carries no fit-dependent quantity
+supporting_data/target_comparisons/jfk_centering_and_draw_sensitivity.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/target_comparisons/reference_namespace.json,descriptive,carries no fit-dependent quantity
+supporting_data/target_comparisons/target_absolute_counts_and_intervals.csv,period,regenerated from the v1.2 period outputs
+supporting_data/target_comparisons/target_absolute_multiplicity.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/target_comparisons/target_comparison_source_tables.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/target_comparisons/target_relative_comparisons.csv,period,regenerated from the v1.2 period outputs
+supporting_data/target_comparisons/target_uncertainty_full.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/uncertainty_catalogue/README.md,descriptive,carries no fit-dependent quantity
+supporting_data/uncertainty_catalogue/reference_namespace.json,descriptive,carries no fit-dependent quantity
+supporting_data/uncertainty_catalogue/uncertainty_catalogue.csv,descriptive,carries no fit-dependent quantity
+supporting_data/uncertainty_catalogue/uncertainty_definitions.json,descriptive,carries no fit-dependent quantity
+supporting_data/uncertainty_catalogue/uncertainty_methods.md,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/unknown_labels/README.md,descriptive,carries no fit-dependent quantity
+supporting_data/unknown_labels/airport_year_label_information.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/unknown_labels/annual_label_information_quality.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/unknown_labels/bounds_display.csv,descriptive,carries no fit-dependent quantity
+supporting_data/unknown_labels/completeness_display.csv,descriptive,carries no fit-dependent quantity
+supporting_data/unknown_labels/display_definitions.json,descriptive,carries no fit-dependent quantity
+supporting_data/unknown_labels/interpretation_metadata.json,descriptive,carries no fit-dependent quantity
+supporting_data/unknown_labels/label_information_quality.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/unknown_labels/missing_label_bounds.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/unknown_labels/quality_display.csv,descriptive,carries no fit-dependent quantity
+supporting_data/unknown_labels/reference_namespace.json,descriptive,carries no fit-dependent quantity
+supporting_data/unknown_labels/scenarios_display.csv,descriptive,carries no fit-dependent quantity
+supporting_data/unknown_labels/selection_bridge.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/unknown_labels/selection_bridge_source.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/unknown_labels/selection_display.csv,descriptive,carries no fit-dependent quantity
+supporting_data/unknown_labels/target_label_completeness.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/unknown_labels/unknown_label_scenarios.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/validation_records/README.md,descriptive,carries no fit-dependent quantity
+supporting_data/validation_records/display_definitions.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/validation_records/evaluation_populations.csv,descriptive,carries no fit-dependent quantity
+supporting_data/validation_records/numerical_checks.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/validation_records/numerical_checks.md,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/validation_records/partition_counts_display.csv,descriptive,carries no fit-dependent quantity
+supporting_data/validation_records/population_counts.csv,invariant,"identical under both specifications, checked against the period output"
+supporting_data/validation_records/reference_namespace.json,descriptive,carries no fit-dependent quantity
+supporting_data/validation_records/saved_fit_population_checks.csv,descriptive,carries no fit-dependent quantity
+supporting_data/validation_records/validation_metadata.json,descriptive,carries no fit-dependent quantity
+supporting_data/validation_records/validation_partition_pairs.csv,descriptive,carries no fit-dependent quantity
+supporting_data/weighting_composition/README.md,descriptive,carries no fit-dependent quantity
+supporting_data/weighting_composition/airport_equal_scores.csv,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/weighting_composition/case_mix_standardization.csv,descriptive,carries no fit-dependent quantity
+supporting_data/weighting_composition/display_definitions.json,not-re-derived,no period counterpart in this distribution; the published values are from the linear fit and have not been checked against the period fit
+supporting_data/weighting_composition/hierarchical_ebl_weighting.csv,period,regenerated from the v1.2 period outputs
+supporting_data/weighting_composition/reference_namespace.json,descriptive,carries no fit-dependent quantity
+supporting_data/weighting_composition/report_volume_calibration.csv,period,regenerated from the v1.2 period outputs
+supporting_data/weighting_composition/report_volume_display.csv,descriptive,carries no fit-dependent quantity
+supporting_data/weighting_composition/report_volume_membership.csv,period,regenerated from the v1.2 period outputs
+supporting_data/weighting_composition/standardization_display.csv,descriptive,carries no fit-dependent quantity
+supporting_data/weighting_composition/weighting_metadata.json,descriptive,carries no fit-dependent quantity

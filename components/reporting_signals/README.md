@@ -35,12 +35,3 @@ Notes
   (outer-test predictions are external) and a categorical-year refit (the event-level
   cohort `analysis_events.parquet` is external). Log-scale subtype simultaneous intervals
   also require the 498 external `attempt_XXX_predictions.npz` files.
-
-## Round-4 task scripts integrated with R5
-
-`round4/` contains the four unchanged scripts from the supplied R5 task folder:
-annual calibration, an optional year-specification patch, log-scale subtype
-simultaneous intervals / zero-draw counts, and manifest regeneration.
-All four are registered as `round4/<script>.py` entries in this component.
-See `round4/README.md` for current commands, requirements and external-input limits.
-The year patch has not been applied to the release model files.

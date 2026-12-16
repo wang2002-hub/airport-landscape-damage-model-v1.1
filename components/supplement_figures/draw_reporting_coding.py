@@ -114,7 +114,7 @@ try:
   ax.set_xlabel('Incident year (20xx)',fontsize=8)
   box=ax.get_position();cax=fig.add_axes([.91,box.y0,.018,box.height]);cb=fig.colorbar(im,cax=cax)
   cb.ax.tick_params(labelsize=7);cb.set_label('Reports' if k==0 else 'Known labels (%)',fontsize=8)
- save(fig,'figS10_annual_reporting')
+ save(fig,'figS09_annual_reporting')
  
  # S9: report coding trajectory and all saved probability-loss benchmarks.
  fig=plt.figure(figsize=(6.5,5.8));gs=fig.add_gridspec(2,2,left=.18,right=.98,top=.93,bottom=.14,hspace=.52,wspace=.35)
@@ -134,7 +134,7 @@ try:
   if k==1:ax.set_yticklabels([])
   if k==0:handles,legendlabels=ax.get_legend_handles_labels()
  fig.legend(handles,legendlabels,loc='lower center',bbox_to_anchor=(.5,.015),ncol=2,fontsize=8,frameon=False)
- save(fig,'figS09_coding_diagnostics')
+ save(fig,'retired_v1_0_coding_diagnostics')
  build={'input_sha256':inputs,'figure_numbers':[8,9],'new_model_fits':0,'new_preprocessing_fits':0,'new_random_draws':0,'annual_target_cells':88,'final_target_reports':int(annual_targets.final_reports.sum()),'final_target_damage':int(annual_targets.final_damage.sum()),'near_target_reports':int(annual_targets.near_reports.sum()),'near_target_known_labels':int(annual_targets.known_labels.sum()),'annual_coding_rows':22,'loss_comparisons':6,'loss_values':12,'maximum_annual_proportion_error':max(annual_errors),'maximum_score_error':max(score_errors),'maximum_saved_prediction_error':prediction_error,'constant_coding_probability':baseline,'exports':{p.name:sha(p) for p in F.iterdir() if p.is_file()}}
  (I.output/'results/reporting_coding_figure_build.json').write_text(json.dumps(build,ensure_ascii=False,indent=2),encoding='utf-8')
  print(json.dumps({k:v for k,v in build.items() if k not in ['input_sha256','exports']},ensure_ascii=False,indent=2))

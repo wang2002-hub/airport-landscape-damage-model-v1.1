@@ -1,0 +1,20 @@
+{
+  "inputs": {
+    "points": {
+      "path": "inputs_period/points.csv",
+      "sha256": "83fe7fa213f00839fa6d51ef7a87ce5c99bad7ad9f8923b4886f9e38881a251a"
+    },
+    "intervals": {
+      "path": "inputs_period/intervals.csv",
+      "sha256": "e477b67bddb2d2e41de00ace39d86e7fa2ec4c228239cf8509a10ebbfd726405"
+    },
+    "dispersion": {
+      "path": "inputs_period/dispersion.csv",
+      "sha256": "8b4ef14031d6b3e83df763448fbc1eeb41582994d2f1296dc66b8c80a864140e"
+    },
+    "funnel": {
+      "path": "inputs_period/funnel.csv",
+      "sha256": "68f9df9b25cb8fd36e0eb0c6ba75a27a03fdf2750587f4c0db8ae554330d9811"
+    }
+  }
+}

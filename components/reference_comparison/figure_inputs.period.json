@@ -1,0 +1,12 @@
+{
+  "inputs": {
+    "paired_profiles": {
+      "path": "inputs_period/paired_profiles.csv",
+      "sha256": "04a56d59cb68cc6ca100e21ed025b81ecf8906c4c48428bdd8d94e20bb1b1b56"
+    },
+    "paired_set_comparisons": {
+      "path": "inputs_period/paired_set_comparisons.csv",
+      "sha256": "7e8fa54a85e20f2ea93be4c22e25cb765348140274a6529d26626d918e78b8cd"
+    }
+  }
+}

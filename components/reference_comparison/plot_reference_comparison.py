@@ -10,6 +10,8 @@ from matplotlib.lines import Line2D
 from matplotlib.ticker import FixedLocator,FixedFormatter,NullLocator
 HERE=Path(__file__).resolve().parent
 sys.path.insert(0,str(HERE/'qa_tools'))
+sys.path.insert(0,str(HERE.parents[1]))
+import year_spec
 from audit_panel_alignment import require_matplotlib_panel_alignment
 
 def run(paths,OUT):
@@ -18,10 +20,12 @@ def run(paths,OUT):
      'axes.spines.top':False,'axes.spines.right':False,'axes.linewidth':.7,'pdf.fonttype':42,'svg.fonttype':'none','savefig.facecolor':'white'})
     INK='#4F5D64';BLUE='#266B8D';ORANGE='#A75A28'
     d=pd.read_csv(paths['paired_profiles']);p=pd.read_csv(paths['paired_set_comparisons'])
-    assert len(d)==144 and d[['ordinary_EB','glmm_EBL']].gt(0).all().all()
+    NPAIR=year_spec.expect('reference.paired_airports');RHO=year_spec.expect('reference.paired_spearman')
+    NDIFF=year_spec.expect('reference.different_top_membership')
+    assert len(d)==NPAIR and d[['ordinary_EB','glmm_EBL']].gt(0).all().all()
     assert len(p)==10 and p[['top_jaccard','flag_jaccard']].ge(0).all().all() and p[['top_jaccard','flag_jaccard']].le(1).all().all()
-    assert round(d.ordinary_EB.corr(d.glmm_EBL,method='spearman'),4)==0.9878
-    assert len(d[d.different_top_membership])==4
+    assert round(d.ordinary_EB.corr(d.glmm_EBL,method='spearman'),4)==RHO
+    assert len(d[d.different_top_membership])==NDIFF
     assert d[['ordinary_EB','glmm_EBL']].ge(.13).all().all() and d[['ordinary_EB','glmm_EBL']].le(2.3).all().all()
     fig,axs=plt.subplots(1,2,figsize=(6.5,4.6));fig.subplots_adjust(left=.105,right=.975,top=.85,bottom=.33,wspace=.65)
     a,b=axs
@@ -33,7 +37,7 @@ def run(paths,OUT):
     a.set(xscale='log',yscale='log',xlim=(.13,2.3),ylim=(.13,2.3),xlabel='O/E: ordinary logistic EB\n(log scale)',ylabel='O/E: hierarchical EBL (log scale)')
     for axis in [a.xaxis,a.yaxis]:
      axis.set_major_locator(FixedLocator([.2,.5,1,2]));axis.set_major_formatter(FixedFormatter(['0.2','0.5','1','2']));axis.set_minor_locator(NullLocator())
-    a.text(.04,.95,'144 airports\nSpearman = 0.9878',transform=a.transAxes,va='top',fontsize=7.5,linespacing=1.3)
+    a.text(.04,.95,f'{NPAIR} airports\nSpearman = {RHO:.4f}',transform=a.transAxes,va='top',fontsize=7.5,linespacing=1.3)
     y=np.arange(10)
     b.scatter(p.top_jaccard,y-.13,c=BLUE,s=17,marker='o',zorder=3)
     b.scatter(p.flag_jaccard,y+.13,c=ORANGE,s=19,marker='D',zorder=3)
@@ -49,13 +53,13 @@ def run(paths,OUT):
     b.legend(handles=[Line2D([],[],marker='o',color=BLUE,lw=0,ms=4,label='Highest decile'),Line2D([],[],marker='D',color=ORANGE,lw=0,ms=4,label='Conditional 99.8% flags')],loc='upper left',bbox_to_anchor=(-.03,-.36),borderaxespad=0,handlelength=1.3,labelspacing=.7)
     fig.text(.105,.05,'O: ordinary logistic; H: hierarchical logistic; G: gradient boosting.',fontsize=7.5)
     fig.canvas.draw()
-    require_matplotlib_panel_alignment(fig,axes=list(axs),panel_ids=['A','B'],json_out=OUT/'fig04_paired_profiles_and_overlap.alignment.json',overlay_svg=OUT/'fig04_paired_profiles_and_overlap.alignment.svg',tolerance_pt=1.5,gutter_tolerance_pt=1.5,require_panel_labels=True,strict=True)
-    stem=OUT/'fig04_paired_profiles_and_overlap'
+    require_matplotlib_panel_alignment(fig,axes=list(axs),panel_ids=['A','B'],json_out=OUT/'fig06_paired_profiles_and_overlap.alignment.json',overlay_svg=OUT/'fig06_paired_profiles_and_overlap.alignment.svg',tolerance_pt=1.5,gutter_tolerance_pt=1.5,require_panel_labels=True,strict=True)
+    stem=OUT/'fig06_paired_profiles_and_overlap'
     fig.savefig(stem.with_suffix('.pdf'));fig.savefig(stem.with_suffix('.svg'))
     fig.savefig(stem.with_suffix('.png'),dpi=600);fig.savefig(stem.with_suffix('.tiff'),dpi=600,pil_kwargs={'compression':'tiff_lzw'})
-    fig.savefig(OUT/'fig04_paired_profiles_and_overlap_preview.png',dpi=300)
+    fig.savefig(OUT/'fig06_paired_profiles_and_overlap_preview.png',dpi=300)
     plt.close(fig)
-    print('Figure 4 exported with all 144 paired profiles and ten reference pairs.')
+    print('Figure 6 exported with all 144 paired profiles and ten reference pairs.')
 
 if __name__=='__main__':
     from input_config import execute

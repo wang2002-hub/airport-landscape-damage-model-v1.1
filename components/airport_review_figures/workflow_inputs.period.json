@@ -1,0 +1,12 @@
+{
+  "inputs": {
+    "airport_comparisons": {
+      "path": "inputs_period/airport_comparisons.csv",
+      "sha256": "827ca2360c99a0bdfbdc8b9e077924426ab6a0a19c6656dfa1e28d674beaea18"
+    },
+    "damage_extent": {
+      "path": "inputs_period/damage_extent.csv",
+      "sha256": "e7e2d68e67d59802f024f61f9ae296aa6f48708a40a60cd38551cfed90470057"
+    }
+  }
+}

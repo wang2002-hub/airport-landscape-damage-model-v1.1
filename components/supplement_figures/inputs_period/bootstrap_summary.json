@@ -1,0 +1,15 @@
+{
+  "attempts": 500,
+  "successful": 498,
+  "failures": [
+    275,
+    291
+  ],
+  "selected_scales": {
+    "rings": 261,
+    "b03": 135,
+    "b13": 61,
+    "b08": 41
+  },
+  "sum_worker_seconds": 2850.9713621139526
+}

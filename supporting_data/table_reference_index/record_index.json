@@ -127,57 +127,63 @@
       "title": "Annual damage extent composition"
     },
     {
+      "key": "supp_results.year_specification",
+      "source_label": "new in v1.2",
+      "current_label": "S22",
+      "title": "Year specification sensitivity"
+    },
+    {
       "key": "supp_diagnostics.coding_standardization",
       "source_label": "S42",
-      "current_label": "S22",
+      "current_label": "S23",
       "title": "M? composition relative to national year and reporting strata"
     },
     {
       "key": "supp_diagnostics.selection",
       "source_label": "S44",
-      "current_label": "S23",
+      "current_label": "S24",
       "title": "Label and environmental selection bridge"
     },
     {
       "key": "supp_diagnostics.bounds",
       "source_label": "S46",
-      "current_label": "S24",
+      "current_label": "S25",
       "title": "Target label completeness and descriptive damage-proportion bounds"
     },
     {
       "key": "supp_context.national",
       "source_label": "S51",
-      "current_label": "S25",
+      "current_label": "S26",
       "title": "Paired national landscape changes"
     },
     {
       "key": "supp_context.local_paired",
       "source_label": "S52",
-      "current_label": "S26",
+      "current_label": "S27",
       "title": "Local EB-to-EBL landscape increments with fixed predictions"
     },
     {
       "key": "supp_context.pipeline",
       "source_label": "S53",
-      "current_label": "S27",
+      "current_label": "S28",
       "title": "EB-to-EBL intervals from repeated national development"
     },
     {
       "key": "supp_context.enhanced_absolute",
       "source_label": "S54",
-      "current_label": "S28",
+      "current_label": "S29",
       "title": "Expanded event models and paired landscape increments"
     },
     {
       "key": "supp_context.sensitivity",
       "source_label": "S56",
-      "current_label": "S29",
+      "current_label": "S30",
       "title": "Bird-informed landscape increments across sensitivity scenarios"
     },
     {
       "key": "supp_context.consequence_amounts",
       "source_label": "S62",
-      "current_label": "S30",
+      "current_label": "S31",
       "title": "Recorded downtime and repair-cost summaries with missingness"
     }
   ],

@@ -7,6 +7,8 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.colors import Normalize
 from matplotlib.cm import ScalarMappable
+sys.path.insert(0,str(Path(__file__).resolve().parents[2]))
+import year_spec
 from plot_inputs import Inputs
 I=Inputs(__doc__);F=I.output/'figures'
 def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
@@ -22,12 +24,12 @@ try:
  models=['ordinary_EB','glmm_EB','glmm_EBL','hgb_EB','hgb_EBL'];labels=['O-EB','H-EB','H-EBL','G-EB','G-EBL']
  controls=['conditional','all','expected_ge5','reports_ge100']
  allids=set(base.airport);common=set(base[(base.model=='glmm_EBL')&(base.E>=5)].airport)
- assert len(allids)==1375 and len(common)==144
+ assert len(allids)==year_spec.expect('national.airports_total') and len(common)==year_spec.expect('national.airports_expected_ge5')
  assert not allids.intersection({'KDEN','KJFK','KMIA','KMSP','KBOS','KSFO','KSAT','KSTL'})
  sets={};rows=[];members=[];factor_error=[];bound_error=[]
  for m in models:
-  q=base[base.model==m].set_index('airport');assert set(q.index)==allids and q.n.sum()==46167 and q.O.sum()==3096
-  assert (q.O==0).sum()==602
+  q=base[base.model==m].set_index('airport');assert set(q.index)==allids and q.n.sum()==year_spec.expect('overlap.national_reports') and q.O.sum()==year_spec.expect('overlap.national_damage')
+  assert (q.O==0).sum()==year_spec.expect('overlap.zero_outcome_airports')
   flag=(q.O<q.lower_count_998-1e-9)|(q.O>q.upper_count_998+1e-9)
   assert np.array_equal(flag,q.conditional_flag_998)
   sets['conditional',m]=set(q.index[flag])
@@ -84,7 +86,7 @@ try:
   ax.spines[['top','right','bottom','left']].set_visible(False);ax.tick_params(length=0)
  cax=fig.add_axes([.29,.075,.46,.02]);cb=fig.colorbar(ScalarMappable(norm=Normalize(0,1),cmap='Blues'),cax=cax,orientation='horizontal')
  cb.set_ticks([0,.5,1]);cb.set_label('Jaccard overlap',fontsize=8);cb.ax.tick_params(labelsize=8)
- stem='figS08_reference_limit_overlap'
+ stem='figS07_reference_limit_overlap'
  for ext in ['pdf','svg','png','tiff']:
   kw={'dpi':600}
   if ext=='tiff':kw['pil_kwargs']={'compression':'tiff_lzw'}

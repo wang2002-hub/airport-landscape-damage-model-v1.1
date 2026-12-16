@@ -239,14 +239,10 @@
       "d1_annual_damage_check.py",
       "verify_reported_values.py",
       "plot_reporting_signals.py",
-      "plot_coding_losses.py",
-      "round4/annual_calibration_check.py",
-      "round4/apply_year_spec_patch.py",
-      "round4/log_scale_subtype_intervals.py",
-      "round4/regenerate_manifests.py"
+      "plot_coding_losses.py"
     ],
     "manifest": "components/reporting_signals/manifest_sha256.csv",
-    "manifest_sha256": "5a5a39162aeb0017e2b28ee1f82e289fb5bb4b12185fcbd07b544a27f75898f6",
-    "files": 15
+    "manifest_sha256": "ab5dd375a91270891af25b77754dd4587d0d76ac33b0c45d2e87f0c9f85e6d11",
+    "files": 8
   }
 ]

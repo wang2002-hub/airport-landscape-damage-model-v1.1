@@ -75,11 +75,11 @@ try:
  c.axhline(fit['median_rank_width'],c=GRAY,lw=.8,ls='--',label=f'Median width: {fit["median_rank_width"]:,.0f}')
  c.set(xscale='log',xlabel='Eligible reports per airport',ylabel='95% rank interval width',title='C  Rank uncertainty across all 1,383 airports',ylim=(0,1400))
  c.legend(fontsize=7.5,loc='lower left',frameon=False);c.grid(alpha=.12)
- save(fig,'figS05_conditional_airport_ranks')
+ save(fig,'figS04_conditional_airport_ranks')
  display['conditional_target_effects']=t.reset_index().to_dict('records')
  d.to_csv(F/'all_airport_conditional_effects_and_ranks.csv',index=False)
  (I.output/'results/profile_diagnostic_display_values.json').write_text(json.dumps(display,ensure_ascii=False,indent=2),encoding='utf-8')
- record={'input_sha256':inputs,'figure_numbers':[2,3,4],'new_fits':0,'new_random_draws':0,'calibration_groups':20,'composition_airports':8,'national_references':5,'national_evaluation_airports':1375,'national_zero_damage_airports':602,'conditional_rank_airports':1383,'rank_draws_reused':fit['posterior_draws'],'median_rank_interval_width':fit['median_rank_width']}
+ record={'input_sha256':inputs,'figure_numbers':['S2','S4'],'new_fits':0,'new_random_draws':0,'calibration_groups':20,'composition_airports':8,'national_references':5,'national_evaluation_airports':1375,'national_zero_damage_airports':602,'conditional_rank_airports':1383,'rank_draws_reused':fit['posterior_draws'],'median_rank_interval_width':fit['median_rank_width']}
  (I.output/'results/profile_diagnostic_figure_build.json').write_text(json.dumps(record,ensure_ascii=False,indent=2),encoding='utf-8')
  print(json.dumps(record,ensure_ascii=False,indent=2))
 except Exception:

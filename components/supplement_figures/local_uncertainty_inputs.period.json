@@ -1,0 +1,12 @@
+{
+ "paths": {
+  "local_absolute_intervals": "inputs_period/local_absolute_intervals.csv",
+  "local_bootstrap_values": "inputs_period/local_bootstrap_values.parquet",
+  "bootstrap_summary": "inputs_period/bootstrap_summary.json",
+  "primary_joint_intervals": "inputs_period/primary_joint_intervals.csv",
+  "leave_one_year_out": "inputs_period/leave_one_year_out.csv",
+  "leave_one_year_out_summary": "inputs_period/leave_one_year_out_summary.csv",
+  "local_annual_predictions": "inputs_period/local_annual_predictions.csv",
+  "temporal_0_glmm_EBL_predictions": "inputs_period/temporal_0_glmm_EBL_predictions.parquet"
+ }
+}

@@ -10,6 +10,8 @@ import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 from matplotlib.ticker import FixedLocator,FixedFormatter,NullLocator
 HERE=Path(__file__).resolve().parent
+sys.path.insert(0,str(HERE.parents[1]))
+import year_spec
 import argparse
 _parser=argparse.ArgumentParser(description=__doc__)
 _parser.add_argument('--output',type=Path,required=True)
@@ -23,10 +25,15 @@ plt.rcParams.update({'font.family':'sans-serif','font.sans-serif':['Arial','Libe
  'axes.spines.top':False,'axes.spines.right':False,'pdf.fonttype':42,'svg.fonttype':'none',
  'axes.linewidth':.7,'legend.frameon':False,'savefig.facecolor':'white'})
 INK='#38454C';BLUE='#266B8D';FLAG='#A75A28';PURPLE='#77598B';PALE='#B5CED7';GUIDE='#8B949B'
-n=pd.read_csv(HERE/'inputs/national_profiles.csv');t=pd.read_csv(HERE/'inputs/target_control_ranges.csv').set_index('airport')
+IN=year_spec.input_path(HERE)  # period tables where they exist, v1.1 tables otherwise
+n=pd.read_csv(IN('national_profiles.csv'));t=pd.read_csv(IN('target_control_ranges.csv')).set_index('airport')
 order=['KDEN','KJFK','KMIA','KMSP','KBOS','KSFO','KSAT','KSTL'];t=t.loc[order]
-assert len(n)==1375 and n.E.gt(0).all() and t.E.gt(0).all()
-hi=n[n.E>=5];flag=n[n.conditional_flag_998];assert len(hi)==144 and len(flag)==6 and flag.E.ge(5).all()
+# Counts move with the year specification; year_spec resolves them for the active one.
+NALL=year_spec.expect('national.airports_total');NHI=year_spec.expect('national.airports_expected_ge5')
+NFLAG=year_spec.expect('national.conditional_flags_998')
+NPOS=year_spec.expect('national.positive_profiles');NZER=year_spec.expect('national.zero_profiles')
+assert len(n)==NALL and n.E.gt(0).all() and t.E.gt(0).all()
+hi=n[n.E>=5];flag=n[n.conditional_flag_998];assert len(hi)==NHI and len(flag)==NFLAG and flag.E.ge(5).all()
 def panel(ax,letter,title):
     height=ax.get_position().height*ax.figure.get_figheight()*72
     ax.text(0,1+14/height,letter,transform=ax.transAxes,weight='bold',fontsize=10,va='bottom')
@@ -62,15 +69,15 @@ ha=[Line2D([],[],c=INK,marker='o',lw=0,ms=3,label='National O/E'),Line2D([],[],c
 hb=[Line2D([],[],c=PURPLE,marker='D',lw=0,ms=4,label='Target O/E'),Line2D([],[],c=INK,lw=1.4,label='Conditional 99.8% range'),Line2D([],[],c=PALE,lw=4,label='Widened range (sensitivity)')]
 a.legend(handles=ha,loc='upper left',bbox_to_anchor=(-.02,-.23),borderaxespad=0,handlelength=1.7,labelspacing=.55)
 b.legend(handles=hb,loc='upper left',bbox_to_anchor=(-.02,-.23),borderaxespad=0,handlelength=1.7,labelspacing=.55)
-fig.text(.10,.035,'144 airports shown in A; all 1,375 national profiles remain in Fig. S3.',fontsize=7.5)
-pd.DataFrame({'E':x,'illustrative_lower_998':lower,'illustrative_upper_998':upper}).to_csv(HERE/'inputs/normal_poisson_visual_guide.csv',index=False)
-export(fig,'fig02_national_profiles',list(axs),['A','B'])
+fig.text(.10,.035,f'{NHI:,} airports shown in A; all {NALL:,} national profiles remain in Fig. S3.',fontsize=7.5)
+pd.DataFrame({'E':x,'illustrative_lower_998':lower,'illustrative_upper_998':upper}).to_csv(IN('normal_poisson_visual_guide.csv').parent/'normal_poisson_visual_guide.csv',index=False)
+export(fig,'fig04_national_profiles',list(axs),['A','B'])
 
 fig=plt.figure(figsize=(6.5,5.1));gs=fig.add_gridspec(5,2)
 fig.subplots_adjust(left=.105,right=.975,top=.87,bottom=.20,wspace=.47,hspace=.27)
 a=fig.add_subplot(gs[:4,0]);zero=fig.add_subplot(gs[4,0],sharex=a);b=fig.add_subplot(gs[:,1])
 pos=n[n.O>0];zer=n[n.O==0]
-assert len(pos)==773 and len(zer)==602 and pos.OE.gt(0).all()
+assert len(pos)==NPOS and len(zer)==NZER and pos.OE.gt(0).all()
 a.scatter(pos.E,pos.OE,s=9,color=INK,alpha=.5,zorder=2)
 a.scatter(flag.E,flag.OE,s=48,facecolors='none',edgecolors=FLAG,lw=1.1,zorder=3)
 a.set(xscale='log',yscale='log',xlim=(.006,100),ylim=(.025,80),ylabel='O/E (log scale)')
@@ -81,18 +88,18 @@ zero.scatter(zer.E,np.zeros(len(zer)),marker='|',s=12,color=INK,alpha=.45)
 zero.axvline(5,color=BLUE,ls=(0,(3,3)),lw=.8)
 zero.set(xscale='log',ylim=(-.6,.6),yticks=[0],yticklabels=['0'],xlabel='Expected damage E (log scale)')
 log_ticks(zero,'x',[.01,.1,1,10,100],['0.01','0.1','1','10','100'])
-zero.text(.02,.86,'602 zero-damage airports',transform=zero.transAxes,fontsize=7.5,va='top')
-summary=pd.read_csv(HERE/'inputs/national_summary.csv');row=summary.query("display_set=='all' and label==998").iloc[0]
+zero.text(.02,.86,f'{NZER:,} zero-damage airports',transform=zero.transAxes,fontsize=7.5,va='top')
+summary=pd.read_csv(IN('national_summary.csv'));row=summary.query("display_set=='all' and label==998").iloc[0]
 vals=[row.conditional_flags,row.width_flags_phi_all,row.width_flags_phi_expected_ge5,row.width_flags_phi_reports_ge100]
 labels=['Conditional','Widened\nAll airports','Widened\nE ≥ 5','Widened\nn ≥ 100']
 b.barh(range(4),vals,height=.47,color=[INK,BLUE,BLUE,BLUE])
 for y,val in enumerate(vals):b.text(val+.12,y,str(int(val)),va='center',fontsize=8)
 b.set(xlim=(0,7),xticks=[0,2,4,6],ylim=(3.7,-.7),yticks=range(4),yticklabels=labels,xlabel='Flagged airports')
 b.tick_params(axis='y',length=0);panel(b,'B','Width sensitivity')
-fig.text(.105,.08,'A: 773 positive profiles plus 602 zeros; marks may overlap.',fontsize=7.5)
-fig.text(.105,.04,'B: all 1,375 airports evaluated; only dispersion estimation sets change.',fontsize=7.5)
+fig.text(.105,.08,f'A: {NPOS:,} positive profiles plus {NZER:,} zeros; marks may overlap.',fontsize=7.5)
+fig.text(.105,.04,f'B: all {NALL:,} airports evaluated; only dispersion estimation sets change.',fontsize=7.5)
 # The zero strip belongs to panel A, rather than being a third comparable panel.
 # Align the two main panel tops and label anchors; audit the strip width separately.
 assert np.isclose(a.get_position().x0,zero.get_position().x0) and np.isclose(a.get_position().width,zero.get_position().width)
-export(fig,'figS04_complete_national_profiles',[a,b],['A','B'])
-print('Exported Figure 2 and Figure S4 without modifying inferential inputs.')
+export(fig,'figS03_complete_national_profiles',[a,b],['A','B'])
+print('Exported Figure 4 and Figure S3 without modifying inferential inputs.')

@@ -7,20 +7,36 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import Rectangle,FancyArrowPatch
 
 HERE=Path(__file__).resolve().parent
+import sys
+sys.path.insert(0,str(HERE.parents[1]))
+import year_spec
 
 def run(paths,OUT):
     import pandas as pd
     comparison=pd.read_csv(paths['airport_comparisons']).set_index('airport').loc['JFK']
     extent=pd.read_csv(paths['damage_extent'])
     jfk=extent[(extent.airport=='JFK') & (extent.subtype=='undetermined')]
-    assert len(jfk)==1 and int(jfk.observed.iloc[0])==58
-    assert comparison.absolute_sim_low<=1<=comparison.absolute_sim_high
-    assert comparison.relative_sim_low<=1<=comparison.relative_sim_high
+    MQ=year_spec.expect('extent.jfk_undetermined_observed')
+    assert len(jfk)==1 and int(jfk.observed.iloc[0])==MQ
+    # The two simultaneous families answer different questions and, from v1.2,
+    # no longer agree for JFK: the absolute family compares with the national
+    # reference, the relative family with the eight-airport pool. Each is checked
+    # against the bundled result table for the active year specification.
+    ABS1=year_spec.expect('review.absolute_interval_contains_one')
+    REL1=year_spec.expect('review.relative_interval_contains_one')
+    assert (comparison.absolute_sim_low<=1<=comparison.absolute_sim_high)==ABS1
+    assert (comparison.relative_sim_low<=1<=comparison.relative_sim_high)==REL1
+    # Whether the figure reports one verdict or two is decided by the result
+    # table, not by the specification name: the extra lines appear only when
+    # the two reference families actually disagree.
+    DIVERGE=(ABS1!=REL1)
     plt.rcParams.update({'font.family':'sans-serif','font.sans-serif':['Arial','Liberation Sans','DejaVu Sans'],
      'font.size':8.5,'pdf.fonttype':42,'svg.fonttype':'none','savefig.facecolor':'white'})
     # v1.1: box 3-4 gains a second detail line (report-volume calibration, coding period);
     # its height grows by DY points and everything below shifts down by DY.
-    DY=12;H=410.4+DY
+    # v1.2: branch C's condition gains a line (DB) and the footer reports the two
+    # simultaneous families separately on three lines instead of one (DF).
+    DY=12;DB=(10 if DIVERGE else 0);DF=(39 if DIVERGE else 0);H=410.4+DY+DB+DF
     fig=plt.figure(figsize=(6.5,5.7*H/410.4));ax=fig.add_axes([0,0,1,1]);ax.set(xlim=(0,468),ylim=(H,0));ax.axis('off')
     INK='#24282B';EDGE='#78858B';PALE='#F4F6F7';ACCENT='#E7F0F4'
     boxes=[];texts=[]
@@ -46,21 +62,32 @@ def run(paths,OUT):
     arrow('comparison-sensitivity',(234,117+DY),(234,134+DY))
     txt('follow-up',234,195+DY,'6  Choose follow-up from the evidence; actions may overlap',9)
 
+    C_CONDITION=('Local excess unresolved:\nthe simultaneous interval\nagainst the national\nreference includes 1, or\nsensitivity checks change\nthe interpretation.' if DIVERGE else
+     'Local excess unresolved:\nsimultaneous intervals\ninclude 1, or sensitivity\nchecks change the\ninterpretation.')
     branches=[
      ('A',18,'A  Hazard investigation','Stable elevation across\noutcomes and references;\nsimultaneous intervals\nsupport elevation, with\noperational corroboration.','Investigate hazards and\nplausible mechanisms.',PALE),
      ('B',165,'B  Documentation audit','Extent remains unresolved\nor the profile changes with\nreport composition.\nUnderlying records may\nclarify the documentation.','Check extent evidence\nand coding provenance.',ACCENT),
-     ('C',312,'C  Routine monitoring','Local excess unresolved:\nsimultaneous intervals\ninclude 1, or sensitivity\nchecks change the\ninterpretation.','Continue monitoring;\nexamine shared shifts.',PALE)]
+     ('C',312,'C  Routine monitoring',C_CONDITION,'Continue monitoring;\nexamine shared shifts.',PALE)]
     for key,x,title,condition,action,fill in branches:
-        box('branch-'+key,x,226+DY,138,124,fill)
+        box('branch-'+key,x,226+DY,138,124+DB,fill)
         txt(key+'-title',x+69,240+DY,title,8.5)
-        txt(key+'-condition',x+69,281+DY,condition,8.2)
-        txt(key+'-action',x+69,331+DY,action,8.5)
+        txt(key+'-condition',x+69,281+DY+DB/2,condition,8.2)
+        txt(key+'-action',x+69,331+DY+DB,action,8.5)
         arrow('dispatch-'+key,(x+69,213+DY),(x+69,226+DY))
     ax.plot([87,381],[213+DY,213+DY],color=EDGE,lw=.85)
     ax.plot([234,234],[205+DY,213+DY],color=EDGE,lw=.85)
     ax.plot(234,213+DY,'o',color=EDGE,ms=2)
-    txt('JFK',234,372+DY,'JFK: B + C — 58 M? reports; both primary airport intervals include 1.',8.5)
-    txt('boundary',234,395+DY,'Proposed retrospective workflow; prospective effects remain to be evaluated.',8.2)
+    BOUND='Proposed retrospective workflow; prospective effects remain to be evaluated.'
+    if DIVERGE:
+        footer=[('JFK',372+DY+DB,f'JFK: B + C — {MQ} M? reports; the two reference families disagree, so both are recorded.',8.5),
+         ('JFK-national',386+DY+DB,'National reference: the simultaneous interval includes 1 and the conditional 99.8% count limits do not flag.',8.2),
+         ('JFK-pool',400+DY+DB,'Eight-airport pool: the simultaneous interval excludes 1.',8.2),
+         ('JFK-rule',414+DY+DB,'Where the two families disagree, record both rather than choosing one.',8.2),
+         ('boundary',434+DY+DB,BOUND,8.2)]
+    else:
+        footer=[('JFK',372+DY,f'JFK: B + C — {MQ} M? reports; both primary airport intervals include 1.',8.5),
+         ('boundary',395+DY,BOUND,8.2)]
+    for key,y,line,size in footer: txt(key,234,y,line,size)
 
     fig.canvas.draw();renderer=fig.canvas.get_renderer()
     layout=[]
@@ -79,8 +106,8 @@ def run(paths,OUT):
         for name in names:
             b=next(r['bounds_pt'] for r in layout if r['id']=='label-'+name)
             assert b[0]>=x+3 and b[2]<=x+w-3 and b[1]>=y+3 and b[3]<=y+h-3,(key,name,b)
-    (OUT/'fig06_review_protocol.geometry.json').write_text(json.dumps({'passed':True,'canvas_pt':[468,H],'font_floor_pt':8.2,'comparable_branch_boxes':boxes[-3:],'text_boxes':layout,'layout_type':'One workflow; branch cards have identical width, height and top alignment. No quantitative panels.'},indent=2),encoding='utf-8')
-    stem=OUT/'fig06_review_protocol'
+    (OUT/'fig07_review_protocol.geometry.json').write_text(json.dumps({'passed':True,'canvas_pt':[468,H],'font_floor_pt':8.2,'comparable_branch_boxes':boxes[-3:],'text_boxes':layout,'layout_type':'One workflow; branch cards have identical width, height and top alignment. No quantitative panels.'},indent=2),encoding='utf-8')
+    stem=OUT/'fig07_review_protocol'
     fig.savefig(stem.with_suffix('.pdf'));fig.savefig(stem.with_suffix('.svg'))
     # The drawing is self-contained; remove the optional external SVG 1.1 DTD.
     svg=stem.with_suffix('.svg')
@@ -91,7 +118,7 @@ def run(paths,OUT):
     svg.write_text(svg_text,encoding='utf-8')
     fig.savefig(stem.with_suffix('.png'),dpi=600)
     fig.savefig(stem.with_suffix('.tiff'),dpi=600,pil_kwargs={'compression':'tiff_lzw'})
-    fig.savefig(OUT/'fig06_review_protocol_preview.png',dpi=300)
+    fig.savefig(OUT/'fig07_review_protocol_preview.png',dpi=300)
     plt.close(fig)
     print('Exported the conditional review workflow.')
 

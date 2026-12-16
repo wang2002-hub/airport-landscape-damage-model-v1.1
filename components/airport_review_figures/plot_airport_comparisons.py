@@ -11,6 +11,8 @@ from matplotlib.ticker import FixedLocator, FixedFormatter, NullLocator
 
 HERE=Path(__file__).resolve().parent
 sys.path.insert(0,str(HERE/'qa_tools'))
+sys.path.insert(0,str(HERE.parents[1]))
+import year_spec
 from audit_panel_alignment import require_matplotlib_panel_alignment
 plt.rcParams.update({'font.family':'sans-serif','font.sans-serif':['Arial','DejaVu Sans'],
  'font.size':8.5,'axes.titlesize':9,'axes.labelsize':8.5,'xtick.labelsize':8,
@@ -74,8 +76,8 @@ def draw_three(data,out):
              Line2D([],[],color=INK,marker='D',lw=1.1,ms=4,label='Pooled 95% (pointwise)')]
     fig.legend(handles=handles,loc='lower center',bbox_to_anchor=(.52,.095),ncol=3,
                handlelength=1.6,columnspacing=1.4,handletextpad=.6)
-    fig.text(.105,.045,'JFK relative simultaneous interval: 0.9979–1.6786. Each airport contributes to the pool.',fontsize=7.5)
-    export(fig,out,'fig03_airport_comparisons',list(axs),['A','B'])
+    fig.text(.105,.045,f"JFK relative simultaneous interval: {year_spec.expect('targets.jfk_relative_simultaneous_text')}. Each airport contributes to the pool.",fontsize=7.5)
+    export(fig,out,'fig05_airport_comparisons',list(axs),['A','B'])
 
 def draw_five(data,out):
     d=pd.read_csv(data['damage_extent']);p=d[d.airport=='Pooled'].set_index('subtype')
@@ -85,7 +87,7 @@ def draw_five(data,out):
     a=fig.add_subplot(gs[0,0]);b=fig.add_subplot(gs[1,0]);c=fig.add_subplot(gs[:,1])
     obs=[p.loc['undetermined','observed'],p.loc['documented','observed']]
     exp=[p.loc['undetermined','expected'],p.loc['documented','expected']]
-    assert sum(obs)==309 and np.isclose(sum(exp),275.6398606949824)
+    assert sum(obs)==year_spec.expect('targets.pooled_observed') and np.isclose(sum(exp),year_spec.expect('targets.pooled_expected'))
     for yy,values in enumerate([obs,exp]):
         left=0
         for j,(v,color) in enumerate(zip(values,[BROWN,BLUE])):
@@ -111,7 +113,7 @@ def draw_five(data,out):
              Line2D([],[],color=BLUE,marker='s',lw=1.1,ms=4,label='Documented extent')]
     fig.legend(handles=handles,loc='lower center',bbox_to_anchor=(.53,.055),ncol=2,
                handlelength=1.7,columnspacing=2.0,handletextpad=.7)
-    export(fig,out,'fig05_damage_extent', [a,b,c],['A','B','C'])
+    export(fig,out,'fig03_damage_extent', [a,b,c],['A','B','C'])
 
 def run(paths,out):
     draw_three(paths,out)

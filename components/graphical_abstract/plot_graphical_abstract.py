@@ -5,6 +5,8 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.ticker import FixedLocator,FixedFormatter,NullLocator
 sys.path.insert(0,str(Path(__file__).resolve().parent/'qa_tools'))
+sys.path.insert(0,str(Path(__file__).resolve().parents[2]))
+import year_spec
 from audit_panel_alignment import require_matplotlib_panel_alignment
 def save(p,x):p.write_text(json.dumps(x,indent=2),encoding='utf-8')
 def rows(p):
@@ -17,7 +19,7 @@ def run(paths,O):
     national=next(x for x in rows(dispersion) if x['endpoint']=='documented_damage' and x['subset']=='all_available')
     f=next(x for x in rows(funnel) if x['model']=='glmm_EBL' and x['display_set']=='all' and x['label']=='998')
     counts=[int(f['conditional_flags']),int(f['width_flags_phi_all'])]
-    assert counts==[6,2] and int(national['airports'])==1375
+    assert counts==year_spec.expect('abstract.flag_counts') and int(national['airports'])==year_spec.expect('national.airports_total')
     assert float(pool['n'])==5936 and float(pool['O'])==309
     assert all(float(ivals[k]['low'])<1<float(ivals[k]['high']) for k in ['OE','OE_undetermined','OE_documented'])
     source=[]
@@ -63,14 +65,14 @@ def run(paths,O):
      assert 0 < lo <= v <= hi, 'Log-axis intervals must be positive and ordered'
      ax.errorbar(v,y,xerr=[[v-lo],[hi-v]],fmt=marker,ms=4.5,color=color,elinewidth=1.3,capsize=3,capthick=.9)
     ratio_axis(bb,(.8,1.5),[.8,1,1.5],['0.8','1','1.5']);bb.set_ylim(0,1);point(bb,ivals['OE'],.5,blue)
-    label(.555,.523,'Joint 95% interval  0.91–1.31\n5,936 reports · 309 damage outcomes',6.7)
+    label(.555,.523,f"Joint 95% interval  {year_spec.expect('abstract.pooled_oe_interval_text')}\n{int(float(pool['n'])):,} reports · {int(float(pool['O']))} damage outcomes",6.7)
 
     label(.045,.440,'c  Pooled damage-extent decomposition',8,'bold')
     label(.045,.400,'Annual national extent proportions · unchanged report collection',6.5)
     cc=fig.add_axes([.55,.245,.395,.12],label='c')
     ratio_axis(cc,(.4,1.6),[.5,1,1.5],['0.5','1','1.5']);cc.set_ylim(-.6,1.6)
     point(cc,ivals['OE_undetermined'],1,amber,'o');point(cc,ivals['OE_documented'],0,blue,'s')
-    for y,key,txt,col in [(1,'OE_undetermined','Undetermined extent (252)',amber),(0,'OE_documented','Documented extent (57)',blue)]:
+    for y,key,txt,col in [(1,'OE_undetermined',f"Undetermined extent ({year_spec.expect('extent.pooled_undetermined_observed')})",amber),(0,'OE_documented',f"Documented extent ({year_spec.expect('extent.pooled_documented_observed')})",blue)]:
      yy=.245+.12*(y+.6)/2.2
      label(.06,yy+.017,txt,6.7,color=col)
      label(.06,yy-.009,f"O/E  {float(ivals[key]['estimate']):.2f}",6.5,color=muted)
