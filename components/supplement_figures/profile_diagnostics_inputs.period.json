@@ -1,0 +1,13 @@
+{
+  "paths": {
+    "national_calibration_deciles": "inputs_period/national_calibration_deciles.csv",
+    "case_mix_standardization": "../../supporting_data/weighting_composition/case_mix_standardization.csv",
+    "national_funnel_summary": "inputs_period/national_funnel_summary.csv",
+    "funnel_dispersion_factors": "inputs_period/funnel_dispersion_factors.csv",
+    "target_funnel_limit_audit": "inputs_period/target_funnel_limit_audit.csv",
+    "national_funnel_limit_audit": "inputs_period/national_funnel_limit_audit.csv",
+    "national_funnel_width_sensitivity": "inputs_period/national_funnel_width_sensitivity.csv",
+    "airport_partial_pooling": "inputs_period/airport_partial_pooling.csv",
+    "partial_pooling_fit": "inputs_period/partial_pooling_fit.json"
+  }
+}

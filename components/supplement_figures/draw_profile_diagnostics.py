@@ -27,6 +27,7 @@ def save(fig,stem):
 
 # S2: separate calibration populations from descriptive standardization.
 import traceback
+built=[]
 try:
  c=read(I.path('national_calibration_deciles'))
  s=read(I.path('case_mix_standardization')).set_index('airport').loc[[a[1:] for a in order]]
@@ -57,7 +58,13 @@ try:
  ax.legend(loc='lower center',bbox_to_anchor=(.5,-.49),fontsize=7.5,ncol=1,frameon=False)
  save(fig,'figS02_calibration_and_composition')
  display['calibration']=c.to_dict('records');display['standardization']=s.reset_index().to_dict('records')
- 
+ built.append('S2')
+except Exception:
+ # S4 shares no data with S2, so a missing S2 input must not take it down as well.
+ (I.output/'logs/profile_diagnostics_s2_failure.json').write_text(json.dumps({'traceback':traceback.format_exc()},indent=2),encoding='utf-8')
+
+# S4: conditional airport effects and rank uncertainty.
+try:
  d=read(I.path('airport_partial_pooling'));fit=read(I.path('partial_pooling_fit'));t=d.set_index('airport').loc[order]
  assert len(d)==1383 and d.n.sum()==52103 and d.target.sum()==8
  assert (d.rank_low<=d.rank_high).all() and (d.low_b<d.high_b).all()
@@ -76,10 +83,11 @@ try:
  c.set(xscale='log',xlabel='Eligible reports per airport',ylabel='95% rank interval width',title='C  Rank uncertainty across all 1,383 airports',ylim=(0,1400))
  c.legend(fontsize=7.5,loc='lower left',frameon=False);c.grid(alpha=.12)
  save(fig,'figS04_conditional_airport_ranks')
+ built.append('S4')
  display['conditional_target_effects']=t.reset_index().to_dict('records')
  d.to_csv(F/'all_airport_conditional_effects_and_ranks.csv',index=False)
  (I.output/'results/profile_diagnostic_display_values.json').write_text(json.dumps(display,ensure_ascii=False,indent=2),encoding='utf-8')
- record={'input_sha256':inputs,'figure_numbers':['S2','S4'],'new_fits':0,'new_random_draws':0,'calibration_groups':20,'composition_airports':8,'national_references':5,'national_evaluation_airports':1375,'national_zero_damage_airports':602,'conditional_rank_airports':1383,'rank_draws_reused':fit['posterior_draws'],'median_rank_interval_width':fit['median_rank_width']}
+ record={'input_sha256':inputs,'figure_numbers':built,'new_fits':0,'new_random_draws':0,'calibration_groups':len(display.get('calibration',[])),'composition_airports':8,'national_references':5,'national_evaluation_airports':1375,'national_zero_damage_airports':602,'conditional_rank_airports':1383,'rank_draws_reused':fit['posterior_draws'],'median_rank_interval_width':fit['median_rank_width']}
  (I.output/'results/profile_diagnostic_figure_build.json').write_text(json.dumps(record,ensure_ascii=False,indent=2),encoding='utf-8')
  print(json.dumps(record,ensure_ascii=False,indent=2))
 except Exception:

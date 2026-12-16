@@ -1,0 +1,385 @@
+{
+  "optim": {
+    "success": true,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "iterations": 79,
+    "max_abs_gradient": 0.010218157882760032,
+    "negative_loglik_penalized": 9321.14592104419,
+    "sigma": 0.34485437742162,
+    "rho_boundary": false
+  },
+  "n": 52103,
+  "airports": 1383,
+  "encoder": {
+    "training_correlation_audit": [
+      {
+        "feature_a": "water_fraction",
+        "feature_b": "wetland_fraction",
+        "pearson_r": 0.07567980731932596,
+        "spearman_r": 0.43907706101800026,
+        "n_training_airport_years": 5965,
+        "flag_abs_gt_0_8": false
+      },
+      {
+        "feature_a": "water_fraction",
+        "feature_b": "cropland_fraction",
+        "pearson_r": -0.14961195287761028,
+        "spearman_r": -0.0874183183265511,
+        "n_training_airport_years": 5965,
+        "flag_abs_gt_0_8": false
+      },
+      {
+        "feature_a": "wetland_fraction",
+        "feature_b": "cropland_fraction",
+        "pearson_r": -0.11859338137507687,
+        "spearman_r": 0.006996865841573508,
+        "n_training_airport_years": 5965,
+        "flag_abs_gt_0_8": false
+      },
+      {
+        "feature_a": "water_fraction",
+        "feature_b": "grassland_fraction",
+        "pearson_r": -0.09432623157771133,
+        "spearman_r": 0.03400835649746218,
+        "n_training_airport_years": 5965,
+        "flag_abs_gt_0_8": false
+      },
+      {
+        "feature_a": "wetland_fraction",
+        "feature_b": "grassland_fraction",
+        "pearson_r": -0.11835208354927917,
+        "spearman_r": 0.0637851806367871,
+        "n_training_airport_years": 5965,
+        "flag_abs_gt_0_8": false
+      },
+      {
+        "feature_a": "cropland_fraction",
+        "feature_b": "grassland_fraction",
+        "pearson_r": 0.01641967653607334,
+        "spearman_r": 0.12929554075766939,
+        "n_training_airport_years": 5965,
+        "flag_abs_gt_0_8": false
+      },
+      {
+        "feature_a": "water_fraction",
+        "feature_b": "pasture_fraction",
+        "pearson_r": -0.13046208964304276,
+        "spearman_r": 0.03259596086182746,
+        "n_training_airport_years": 5965,
+        "flag_abs_gt_0_8": false
+      },
+      {
+        "feature_a": "wetland_fraction",
+        "feature_b": "pasture_fraction",
+        "pearson_r": -0.028593876484014097,
+        "spearman_r": 0.19162753587918108,
+        "n_training_airport_years": 5965,
+        "flag_abs_gt_0_8": false
+      },
+      {
+        "feature_a": "cropland_fraction",
+        "feature_b": "pasture_fraction",
+        "pearson_r": 0.010135820146846625,
+        "spearman_r": 0.29588517527227265,
+        "n_training_airport_years": 5965,
+        "flag_abs_gt_0_8": false
+      },
+      {
+        "feature_a": "grassland_fraction",
+        "feature_b": "pasture_fraction",
+        "pearson_r": -0.1183693694091407,
+        "spearman_r": 0.011459884967077668,
+        "n_training_airport_years": 5965,
+        "flag_abs_gt_0_8": false
+      },
+      {
+        "feature_a": "water_fraction",
+        "feature_b": "impervious_mean_pct",
+        "pearson_r": 0.007024382896477432,
+        "spearman_r": 0.025740070100947338,
+        "n_training_airport_years": 5965,
+        "flag_abs_gt_0_8": false
+      },
+      {
+        "feature_a": "wetland_fraction",
+        "feature_b": "impervious_mean_pct",
+        "pearson_r": -0.24700486907259708,
+        "spearman_r": -0.1711400801123289,
+        "n_training_airport_years": 5965,
+        "flag_abs_gt_0_8": false
+      },
+      {
+        "feature_a": "cropland_fraction",
+        "feature_b": "impervious_mean_pct",
+        "pearson_r": -0.3949143941634066,
+        "spearman_r": -0.38390904432184036,
+        "n_training_airport_years": 5965,
+        "flag_abs_gt_0_8": false
+      },
+      {
+        "feature_a": "grassland_fraction",
+        "feature_b": "impervious_mean_pct",
+        "pearson_r": -0.20205911144850797,
+        "spearman_r": -0.2952370864069371,
+        "n_training_airport_years": 5965,
+        "flag_abs_gt_0_8": false
+      },
+      {
+        "feature_a": "pasture_fraction",
+        "feature_b": "impervious_mean_pct",
+        "pearson_r": -0.3725934620301466,
+        "spearman_r": -0.4524151313159982,
+        "n_training_airport_years": 5965,
+        "flag_abs_gt_0_8": false
+      }
+    ],
+    "screening_enabled": true,
+    "dropped_features": [],
+    "scale": "b03",
+    "geography": false,
+    "bird_adjustment": 1,
+    "mode": "level",
+    "numeric": [
+      "year",
+      "month_sin",
+      "month_cos",
+      "water_fraction",
+      "wetland_fraction",
+      "cropland_fraction",
+      "grassland_fraction",
+      "pasture_fraction",
+      "impervious_mean_pct"
+    ],
+    "medians": {
+      "year": 0.2,
+      "month_sin": -0.4999999999999997,
+      "month_cos": -0.4999999999999998,
+      "water_fraction": 0.004392526339243,
+      "wetland_fraction": 0.0142334023244706,
+      "cropland_fraction": 0.0001591849729385,
+      "grassland_fraction": 0.0007636502481863,
+      "pasture_fraction": 0.0044564698392487,
+      "impervious_mean_pct": 0.38994556913674555
+    },
+    "means": {
+      "year": 0.08267086348194917,
+      "month_sin": -0.2528070132210367,
+      "month_cos": -0.20904943595808742,
+      "water_fraction": 0.05431609555655478,
+      "wetland_fraction": 0.04356865077109307,
+      "cropland_fraction": 0.051584389230383616,
+      "grassland_fraction": 0.02679268264347226,
+      "pasture_fraction": 0.035059095698363275,
+      "impervious_mean_pct": 0.3785606178460906
+    },
+    "standard_deviations": {
+      "year": 0.6622289454719612,
+      "month_sin": 0.6825087458626984,
+      "month_cos": 0.6531223156597779,
+      "water_fraction": 0.11187445416773016,
+      "wetland_fraction": 0.07470797445076824,
+      "cropland_fraction": 0.12483737372542912,
+      "grassland_fraction": 0.07563206665052755,
+      "pasture_fraction": 0.08684711703669902,
+      "impervious_mean_pct": 0.1697156597656121
+    },
+    "missing_indicators": [],
+    "categories": {
+      "coding_period": [
+        "2017+",
+        "2015",
+        "2016"
+      ],
+      "aircraft_mass_class": [
+        "4",
+        "3",
+        "1",
+        "2",
+        "5",
+        "Unknown"
+      ],
+      "phase": [
+        "Approach",
+        "Landing Roll",
+        "Take-off Run",
+        "Climb"
+      ],
+      "bird_size_reported": [
+        "Small",
+        "Unknown",
+        "Medium",
+        "Large"
+      ],
+      "number_struck_category": [
+        "1",
+        "2-10",
+        "11-100",
+        "Unknown"
+      ]
+    },
+    "reference_categories": {
+      "coding_period": "2017+",
+      "aircraft_mass_class": "4",
+      "phase": "Approach",
+      "bird_size_reported": "Small",
+      "number_struck_category": "1"
+    },
+    "feature_names": [
+      "Intercept",
+      "year",
+      "month_sin",
+      "month_cos",
+      "water_fraction",
+      "wetland_fraction",
+      "cropland_fraction",
+      "grassland_fraction",
+      "pasture_fraction",
+      "impervious_mean_pct",
+      "coding_period=2015",
+      "coding_period=2016",
+      "aircraft_mass_class=3",
+      "aircraft_mass_class=1",
+      "aircraft_mass_class=2",
+      "aircraft_mass_class=5",
+      "aircraft_mass_class=Unknown",
+      "phase=Landing Roll",
+      "phase=Take-off Run",
+      "phase=Climb",
+      "bird_size_reported=Unknown",
+      "bird_size_reported=Medium",
+      "bird_size_reported=Large",
+      "number_struck_category=2-10",
+      "number_struck_category=11-100",
+      "number_struck_category=Unknown"
+    ],
+    "training_events": 52103,
+    "training_airports": 1383,
+    "training_year_min": 2015,
+    "training_year_max": 2025,
+    "observed_raw_categories": {
+      "coding_period": [
+        "2017+",
+        "2015",
+        "2016"
+      ],
+      "aircraft_mass_class": [
+        "4",
+        "3",
+        "1",
+        "2",
+        "5",
+        "Unknown"
+      ],
+      "phase": [
+        "Approach",
+        "Landing Roll",
+        "Take-off Run",
+        "Climb"
+      ],
+      "bird_size_reported": [
+        "Small",
+        "Unknown",
+        "Medium",
+        "Large"
+      ],
+      "number_struck_category": [
+        "1",
+        "2-10",
+        "11-100",
+        "Unknown",
+        "More than 100"
+      ]
+    },
+    "retained_raw_categories": {
+      "coding_period": [
+        "2015",
+        "2016",
+        "2017+"
+      ],
+      "aircraft_mass_class": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "Unknown"
+      ],
+      "phase": [
+        "Approach",
+        "Climb",
+        "Landing Roll",
+        "Take-off Run"
+      ],
+      "bird_size_reported": [
+        "Large",
+        "Medium",
+        "Small",
+        "Unknown"
+      ],
+      "number_struck_category": [
+        "1",
+        "11-100",
+        "2-10",
+        "Unknown"
+      ]
+    },
+    "unseen_category_rule": "Truly unseen values use the reference encoding; observed rare values use Other only when pooled training count is at least 30, otherwise reference; fold QC reports unseen values"
+  },
+  "coefficients": [
+    -4.079052992567496,
+    -0.005382394476732831,
+    0.09299910612428115,
+    0.1607680596332051,
+    -0.025932795075268734,
+    0.011163783324561546,
+    0.027021369821754543,
+    0.016201456536476505,
+    0.022253370429730815,
+    -0.04994705119915299,
+    -0.16466876929627935,
+    -0.18194750438040724,
+    0.44945561505996784,
+    1.2927994131318865,
+    1.1175299253922395,
+    -0.08603601226155054,
+    0.20006240717917442,
+    -0.7845283064250548,
+    -0.009888614752702673,
+    0.5184971472967745,
+    0.4827774179591145,
+    1.9975488540540463,
+    3.156767254528538,
+    0.7313369675308832,
+    1.8097064631173212,
+    0.09804754525850459
+  ],
+  "tau": 0.34485437742162,
+  "MOR": 1.3895043838796033,
+  "posterior_draws": 5000,
+  "seed": 20261102,
+  "quadrature_checks": [
+    {
+      "airport": "02C",
+      "grid_mean": -0.006440863267094145,
+      "adaptive_mean": -0.006440863267094171
+    },
+    {
+      "airport": "06FA",
+      "grid_mean": 0.09213614088562588,
+      "adaptive_mean": 0.09213614088562584
+    },
+    {
+      "airport": "KDEN",
+      "grid_mean": 0.08244007640629583,
+      "adaptive_mean": 0.08244007640629772
+    },
+    {
+      "airport": "KJFK",
+      "grid_mean": 0.40307923783230426,
+      "adaptive_mean": 0.40307923783230537
+    }
+  ],
+  "median_rank_width": 1299.0249999999996,
+  "seconds": 5.4607343539828435,
+  "scope": "Full-data explanatory EBL fit including targets; exact-grid conditional posterior at estimated beta/tau. Intervals omit hyperparameter uncertainty; ranks are not safety ranks or out-of-sample validation."
+}
