@@ -17,7 +17,11 @@ Two rules govern it:
 * Every derivation is validated before it is used.  Each display rule is first
   applied to the v1.1 full table and must reproduce the v1.1 display file cell
   for cell; only then is it applied to the period table.  Pass --baseline to
-  point at an unmodified v1.1 tree and the check runs on every rule.
+  point at an unmodified v1.1 tree and the check runs on every rule, including
+  the one whose input is a component output rather than a catalogue file: its
+  v1.1 input is reconstructed from the v1.1 table it was written into, so the
+  rule is covered rather than skipped.  A rule with no such stand-in is counted
+  as a failure, not passed over.
 
 Files with no period counterpart are left untouched and listed in the
 provenance report, which records the fit basis of every catalogue file.
@@ -200,6 +204,31 @@ def render(df, bom, dec):
     return (b'\xef\xbb\xbf' if bom else b'') + text.encode('utf-8')
 
 
+def baseline_funnel_factors(b11):
+    """Reconstruct the v1.1 funnel factors from the v1.1 table they were written into.
+
+    funnel_dispersion_factors.csv is a component output, not a catalogue file, so the
+    v1.1 copy is not in the distribution.  Its two columns that matter here --
+    estimation_airports and phi -- are exactly what v1.1 printed as 'Estimation airports'
+    and 'Factor', so reading them back lets the reproduction check cover this rule too
+    instead of skipping it.  Only the derived column and the layout are under test.
+    """
+    published = pd.read_csv(b11 / 'conditional_profiles/dispersion_sensitivity.csv', encoding='utf-8-sig')
+    published.columns = [c.strip() for c in published.columns]
+    return pd.DataFrame({
+        'model': [m for m in MORD for _ in range(3)],
+        'estimation_set': ['all', 'expected_ge5', 'reports_ge100'] * 5,
+        'estimation_airports': published['Estimation airports'].to_numpy(),
+        'phi': published['Factor'].to_numpy(),
+    })
+
+
+# spec prefix -> builder of that input from an unmodified v1.1 tree
+BASELINE_SUBSTITUTES = {
+    'out:out_audit/results/funnel_dispersion_factors.csv': baseline_funnel_factors,
+}
+
+
 def read_csv(p): return pd.read_csv(p, encoding='utf-8-sig')
 
 def resolve(spec, sd_root, out_root):
@@ -232,9 +261,14 @@ def main(argv=None):
         b11 = Path(a.baseline) / 'supporting_data'
         failures = []
         for tgt, (rule, specs) in DERIVED.items():
-            if any(s.startswith('out:') for s in specs):
-                continue          # period-only source; rule checked on its catalogue inputs below
-            got = rule(*[read_csv(resolve(s, b11, out_root)) for s in specs])
+            missing = [s for s in specs if s.startswith('out:') and s not in BASELINE_SUBSTITUTES]
+            if missing:
+                print(f'  SKIP  no v1.1 stand-in for {missing[0]}: {tgt}')
+                failures.append(tgt)
+                continue
+            frames = [BASELINE_SUBSTITUTES[s](b11) if s in BASELINE_SUBSTITUTES
+                      else read_csv(resolve(s, b11, out_root)) for s in specs]
+            got = rule(*frames)
             want = (b11 / tgt).read_bytes()
             bom, dec = column_decimals(b11 / tgt)
             byte_ok = render(got, bom, dec) == want
