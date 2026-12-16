@@ -1,0 +1,77 @@
+{
+  "output": "table_S31_year_specification_sensitivity.csv",
+  "inputs": [
+    {
+      "filename": "analysis_events.parquet",
+      "sha256": "8dd9a624fc4300935ded071cfd174b51d69cba57f3032fdca7402077e5e27bc8"
+    },
+    {
+      "filename": "spatial_1_glmm_EBL_predictions.parquet",
+      "sha256": "59d27efb53b13072a1443883fc6553652a05a13295f96805db07a4da5cca3a95"
+    },
+    {
+      "filename": "spatial_2_glmm_EBL_predictions.parquet",
+      "sha256": "a2438eac60c3d65381e500a6f9424b27ccfa2771dbbdadd7d80c19a99dd2c591"
+    },
+    {
+      "filename": "spatial_3_glmm_EBL_predictions.parquet",
+      "sha256": "5f6fa4a64900a754dd8ae3c811e6fa3c843a2f4338463167a597667828e447d6"
+    },
+    {
+      "filename": "spatial_4_glmm_EBL_predictions.parquet",
+      "sha256": "6ffe290095722d6641c9447369063e4865dafaf880d11406e3d5111408e2708f"
+    },
+    {
+      "filename": "spatial_5_glmm_EBL_predictions.parquet",
+      "sha256": "075dd78374286bbc8f44c752e8d495ae3812bfffecce5923babac04b0c358caa"
+    },
+    {
+      "filename": "temporal_0_glmm_EBL_predictions.parquet",
+      "sha256": "69ee939664727da657b30ea5c9973f2134e7e12489064ca678e559070b11b0b3"
+    },
+    {
+      "filename": "spatial_1_glmm_EBL_predictions.parquet",
+      "sha256": "c00ddc69709279a54c21928eaaa1a9086c7dc788959323be744c0e5d6f9282c3"
+    },
+    {
+      "filename": "spatial_2_glmm_EBL_predictions.parquet",
+      "sha256": "ee8d86515bebd0cc4b0918c19e72d4ee4df1fea7d38b1081e15b1ff4ab73d726"
+    },
+    {
+      "filename": "spatial_3_glmm_EBL_predictions.parquet",
+      "sha256": "8961d2c1e86f852ffd7f7b3a57e3d9333da742836beaa033442f9c997cff864a"
+    },
+    {
+      "filename": "spatial_4_glmm_EBL_predictions.parquet",
+      "sha256": "f3cee831ef59531b6bbd3e2e2fa3062db7f239c532846a85352dde6b8d021218"
+    },
+    {
+      "filename": "spatial_5_glmm_EBL_predictions.parquet",
+      "sha256": "83d7d62758dac83a82c9011354df25cf1908c44ce46c138188f5c661d6d90d83"
+    },
+    {
+      "filename": "temporal_0_glmm_EBL_predictions.parquet",
+      "sha256": "89c2a77932595bd0ddc89ddc33d8242c156c204a625b683a1effc4846a441df3"
+    },
+    {
+      "filename": "spatial_1_glmm_EBL_predictions.parquet",
+      "sha256": "4ed077f0824d9dfb89968bffb1502e77e987778528bdb2e9340be80b78c61d8b"
+    },
+    {
+      "filename": "spatial_2_glmm_EBL_predictions.parquet",
+      "sha256": "d0b605f6a3e7b39fa57ea0a62efa3f8b14bfadbd10370160c6d1d044fd6d9e72"
+    },
+    {
+      "filename": "spatial_3_glmm_EBL_predictions.parquet",
+      "sha256": "86844a29f054762ec2ed05a1f0c96109a70d7283a326ba8b1ad9719fe2643e66"
+    },
+    {
+      "filename": "spatial_4_glmm_EBL_predictions.parquet",
+      "sha256": "9f5ed9755d8c2157a24bd165a3fdabc50a91a2d46198dbc237c0a02b85d6eba2"
+    },
+    {
+      "filename": "spatial_5_glmm_EBL_predictions.parquet",
+      "sha256": "4a095665ee01e96cf4889d8dd2ebf052921a7ffb798bf648fee45129b474ca0a"
+    }
+  ]
+}

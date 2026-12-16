@@ -1,0 +1,4 @@
+specification,national_reports,national_observed,national_expected,national_oe,brier,log_loss,auc,gap_2015_pp,gap_2016_pp,gap_2017_pp,early_years_gap_over_half_pp,temporal_reports,temporal_observed,temporal_oe,target_reports,target_observed,pooled_target_oe,jfk_oe
+linear,46167,3096,3073.073226,1.007461,0.049957,0.18357,0.845604,-0.332,-0.567,0.527,2,11124,669,0.974458,5936,309,1.121028,1.450843
+period,46167,3096,3072.830228,1.00754,0.04995,0.183527,0.845778,0.002,-0.011,0.069,0,11124,669,0.999126,5936,309,1.094085,1.420891
+categorical,46167,3096,3102.771928,0.997817,0.050021,0.183798,0.845204,-0.079,-0.088,-0.141,0,not fitted,not fitted,not fitted,not fitted,not fitted,not fitted,not fitted

@@ -65,8 +65,15 @@ unmodified v1.1 checkout still renders and verifies exactly as it did at submiss
 - `scan_linear_residue.py`: compares the period and linear source tables field by
   field and searches the submission documents for values that belong to the
   superseded fit. Exit 0 means no residue found.
-- `build_table_s22.py` and Table S22, the year-specification sensitivity table.
-- `renumber_figures_r8.py`, `renumber_supplementary_tables.py`.
+- `build_table_s31.py` and Table S31, the year-specification sensitivity table. It sets the
+  chosen specification beside a linear term alone and one indicator per incident year, under
+  the same reference and evaluations. Every cell is computed from the calibrated predictions
+  of each fit, whose checksums the script records; a combination that was not run is written
+  as `not fitted` rather than left blank. Discrimination and loss barely separate the three;
+  annual calibration and the flag count do.
+- `renumber_figures_r8.py`, `renumber_supplementary_tables.py`. The supplementary tables are
+  not renumbered: the new table is appended as S31, because the document's citation order was
+  already not monotonic and renumbering nine tables days before submission buys nothing.
 - `LICENSE` (MIT) and `DATA_LICENSE.md`. v1.1 carried no licence file at all while the
   archived Zenodo record was CC BY 4.0; the two now agree, and the upstream FAA and
   NLCD terms are stated as not sublicensed.
