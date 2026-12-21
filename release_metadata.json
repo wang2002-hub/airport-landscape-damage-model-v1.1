@@ -1,15 +1,16 @@
 {
   "name": "airport-landscape-damage-model",
   "version": "1.2",
-  "prepared_on": "2026-12-16",
-  "publication_status": "public_github_repository_with_archived_predecessor",
-  "concept_doi": "10.5281/zenodo.24150765",
-  "concept_doi_note": "resolves to the latest archived version; at the time this file was written the latest archived version is 1.1, and the 1.2 archive has not yet been deposited",
+  "prepared_on": "2026-12-20",
+  "publication_status": "GitHub release v1.2; Zenodo archives it as a new version under the concept DOI",
+  "concept_doi": "10.5281/zenodo.24150764",
+  "concept_doi_note": "all versions; resolves to the latest archived version",
+  "version_doi_v1_1": "10.5281/zenodo.24150765",
   "year_specification": "period",
   "year_specification_note": "BIRDSTRIKE_YEAR_SPEC selects the specification and defaults to linear, which reproduces 1.1",
   "software_license": "MIT",
   "data_license": "CC-BY-4.0",
-  "remote_upload_performed": false,
   "document_binding": "manuscript_binding.json",
+  "main_figure_code": "main_figure_code",
   "previous_version": "1.1"
 }

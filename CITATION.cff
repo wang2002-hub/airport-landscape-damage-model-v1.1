@@ -3,14 +3,18 @@ message: "Please cite this software when using the analysis code."
 type: software
 title: "Airport landscape damage model"
 authors:
+  - family-names: "Sheng"
+    given-names: "Yun"
+    affiliation: "Civil Aviation Flight University of China"
+    orcid: "https://orcid.org/0009-0003-4030-0016"
   - family-names: "Wang"
     given-names: "Yangrui"
+    affiliation: "Civil Aviation Flight University of China"
+    orcid: "https://orcid.org/0009-0000-6946-2199"
   - family-names: "Fang"
     given-names: "Xuedong"
-  - family-names: "Tang"
-    given-names: "Dewei"
-  - family-names: "Zhang"
-    given-names: "Xiaowen"
+    affiliation: "Civil Aviation Flight University of China"
+    orcid: "https://orcid.org/0009-0000-9927-0120"
 abstract: "Modular analysis and reproducibility tools for national case mix models and local review of airport bird strike damage reports."
 keywords:
   - aviation safety
@@ -22,6 +26,9 @@ license-url: "https://github.com/wang2002-hub/airport-landscape-damage-model-v1.
 repository-code: "https://github.com/wang2002-hub/airport-landscape-damage-model-v1.1"
 identifiers:
   - type: doi
+    value: "10.5281/zenodo.24150764"
+    description: "Concept DOI (all versions); resolves to the latest archived version."
+  - type: doi
     value: "10.5281/zenodo.24150765"
-    description: "Concept DOI; resolves to the latest archived version."
+    description: "Version DOI of release v1.1."
 version: "1.2"

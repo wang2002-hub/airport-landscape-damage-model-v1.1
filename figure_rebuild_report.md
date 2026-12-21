@@ -553,3 +553,11 @@ place.
 Item 7 of the previous list — the author decision on **Fig. 7** — was supplied
 in round 6 and is done; the figure is re-exported and nothing in the set is
 pending a decision.
+
+## Main figures redrawn for the submission (2026-12-20)
+
+Figures 1–7 were redrawn from the archived result tables by `main_figure_code/make_main_figures.py`
+and replace the earlier main-figure assets in `figure_assets_v1.2/`. Run with only its 28 bundled
+inputs, the script reproduces the seven 500 dpi PNGs pixel for pixel and writes the 600 dpi LZW TIFFs;
+`figure_correspondence.csv` records the checksums. The supplementary figures and the graphical
+abstract are unchanged by this update.

@@ -11,11 +11,11 @@ and the release-level utilities (`run_component.py`, `verify_manifest.py`,
 ## Derived data tables and figures — CC BY 4.0
 
 The aggregate tables under `supporting_data/`, the component input tables under
-`components/*/inputs/`, the prediction tables distributed with the release, and
-the figure assets under `figure_assets/` are released under the Creative Commons
-Attribution 4.0 International licence (CC BY 4.0),
-<https://creativecommons.org/licenses/by/4.0/>. This matches the licence of the
-archived Zenodo record for this software, 10.5281/zenodo.24150765.
+`components/*/inputs/` and `main_figure_code/inputs/`, the prediction tables distributed
+with the release, and the figure assets under `figure_assets/` and `figure_assets_v1.2/`
+are released under the Creative Commons Attribution 4.0 International licence (CC BY 4.0),
+<https://creativecommons.org/licenses/by/4.0/>. This matches the licence of the Zenodo
+archive of this software (concept DOI 10.5281/zenodo.24150764).
 
 Attribution should cite the archived record and the accompanying article.
 

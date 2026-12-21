@@ -112,3 +112,20 @@ unmodified v1.1 checkout still renders and verifies exactly as it did at submiss
 - The figures were re-rendered on Linux. Content is correct and reproducible; the
   Arial-stack figures do not reproduce byte-for-byte against the Windows originals.
 - No claim of a clean-machine installation or of a single full end-to-end run.
+
+## Submission update (2026-12-20)
+
+- `main_figure_code/` added: the driver, the drawing modules and the 28 bundled inputs that
+  redraw the seven main figures of the Reliability Engineering & System Safety submission. Run
+  with only these inputs, it reproduces the 500 dpi PNGs pixel for pixel and writes the 600 dpi
+  LZW TIFFs.
+- `figure_assets_v1.2/fig01`–`fig07` (PNG and TIFF) replaced by the redrawn figures;
+  `figure_correspondence.csv` rows 1–7 point to them and to `main_figure_code`.
+- Zenodo identifiers corrected: 10.5281/zenodo.24150764 is the concept DOI (all versions) and
+  10.5281/zenodo.24150765 is the version DOI of v1.1. `CITATION.cff`, `README.md`, `README_zh.md`,
+  `DATA_LICENSE.md` and `release_metadata.json` now say so.
+- `CITATION.cff` authors aligned with the article and the Zenodo record: Yun Sheng,
+  Yangrui Wang, Xuedong Fang, with the affiliations and ORCID iDs of the v1.1 record.
+- `supporting_data/reporting_correspondence/tripod_ai_correspondence.csv`: items 18e and 18f
+  describe the public archive.
+- Article title updated in `README.md`, `README_zh.md` and `main_figure_code/README.md`.
